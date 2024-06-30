@@ -1,3 +1,4 @@
-# Welcome to the Space Balloon wiki!
+Welcome to the Space Balloon wiki!
 
-© 2024 Bodensee-Gymnasium Lindau
+\
+_© 2024 Bodensee-Gymnasium Lindau_
