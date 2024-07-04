@@ -1,8 +1,8 @@
-## sensor
+## sensors
 Using the i2c protocol with the following sensors
 
 ### bus 1
-gpio pins sda=2 sdl=3
+gpio pins sda=2 scl=3
 - climate
 - ir
 - thermal
@@ -11,7 +11,7 @@ gpio pins sda=2 sdl=3
 gpio pins sda=5 scl=6
 - gps
 
-### bus5
+### bus 5
 gpio pins sda=22 scl=23
 - co2
 
