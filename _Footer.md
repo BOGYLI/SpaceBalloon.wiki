@@ -1,4 +1,5 @@
-[HOME](https://github.com/BOGYLI/SpaceBalloon/wiki/)
+[Source Code](https://github.com/BOGYLI/SpaceBalloon/)
+[Wiki Home](https://github.com/BOGYLI/SpaceBalloon/wiki/)
 
 _© 2024 Bodensee-Gymnasium Lindau_
 
