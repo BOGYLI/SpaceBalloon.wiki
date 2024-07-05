@@ -4,7 +4,7 @@ Using the i2c protocol with the following sensors
 ### bus 1
 gpio pins sda=2 scl=3
 - climate
-- ir
+- spectral
 - thermal
 
 ### bus 4
