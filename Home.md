@@ -1,4 +1,3 @@
 Welcome to the Space Balloon wiki!
 
-\
-_© 2024 Bodensee-Gymnasium Lindau_
+All technological details will be documented here. If anything is missing, please contact the authors @Nikogenia and @Valis-World. Thanks!
