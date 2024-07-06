@@ -6,4 +6,4 @@ All technological details will be documented here. If anything is missing, pleas
 ## Technological Architecture
 ![technological architecture](https://github.com/BOGYLI/SpaceBalloon/blob/main/docs/architecture-technological.png "technological architecture")
 
-There are two main parts: the balloon and the ground section.
+There are two areas: the raspberry pi in the balloon and the ground setup.
