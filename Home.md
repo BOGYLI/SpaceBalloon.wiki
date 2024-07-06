@@ -6,4 +6,4 @@ All technological details will be documented here. If anything is missing, pleas
 ## Technological Architecture
 ![technological architecture](https://github.com/BOGYLI/SpaceBalloon/blob/main/docs/architecture-technological.png "technological architecture")
 
-There are two areas: the raspberry pi in the balloon and the ground setup.
+There are two areas: the raspberry pi in the balloon and the ground setup. These are connected in a slow but reliable and an experimental high bandwidth way. Read more about the APRS and WiFi Bridge connection [here](https://github.com/BOGYLI/SpaceBalloon/wiki/Communication]. 
