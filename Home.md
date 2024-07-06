@@ -4,6 +4,6 @@ All technological details will be documented here. If anything is missing, pleas
 [@Valis World](https://github.com/valis-world). Thanks!
 
 ## Technological Architecture
-![technological architecture](/docs/architecture-technological.png technological architecture)
+![technological architecture](/docs/architecture-technological.png "technological architecture")
 
 There are two main parts: the balloon and the ground section.
