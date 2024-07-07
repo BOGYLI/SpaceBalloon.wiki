@@ -14,3 +14,11 @@ option: select wifi network and input password
 
 - Clone repo with
 `git clone: https://github.com/BOGYLI/SpaceBalloon.git`
+
+### setup
+
+- go to the code directory: `cd SpaceBalloon`
+
+- Setup environment: `sudo ./setup.sh`
+
+- Create data directories: `sudo ./reset.sh`
