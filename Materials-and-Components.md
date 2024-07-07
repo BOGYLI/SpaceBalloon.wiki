@@ -1,4 +1,3 @@
-## Materials and Components
 
 ### Raspberry Pi
 - We are using a [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) as the heart of our balloon.
