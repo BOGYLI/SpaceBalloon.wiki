@@ -1,33 +1,40 @@
 ## Materials and Components
 
-### rasbberry pi 
+### Raspberry Pi
+- We are using a [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) as the heart of our balloon.
 
-- we are using a [pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) as the hart of our balloon
+### Sensors
+- Onboard sensors include:
+  - [GPS](https://www.sparkfun.com/products/15210)
+  - [Climate sensor](https://www.adafruit.com/product/4716)
+  - [CO₂ sensor](https://www.seeedstudio.com/Grove-VOC-and-eCO2-Gas-Sensor-for-Arduino-SGP30.html)
+  - [Compass module](https://www.az-delivery.de/products/gy-271-kompassmodul-kompass-magnet-sensor-fuer-arduino-und-raspberry-pi)
+  - [UV sensor](https://www.berrybase.de/ml8511-digitales-uv-sensor-modul?number=GY-ML8511)
+  - [Spectral sensor](https://www.sparkfun.com/products/14351)
+  - [Methane sensor](https://www.amazon.de/HUABAN-2PCS-MQ-4-Gas-Methan-Sensormodul-Arduino/dp/B089SQ81HP)
 
-### sensors 
+### Cameras
+- We are using:
+  - [Webcam](https://amzn.eu/d/bogfepb) (5 units for multiple perspectives)
+  - [Runcam Thumb Pro W](https://shop.runcam.com/runcam-thumb-pro-w/) for improved video quality through a side plastic window.
 
-- on board we have a [gps](https://www.sparkfun.com/products/15210), 
-                     [climate](https://www.adafruit.com/product/4716), 
-                     [CO₂](https://www.seeedstudio.com/Grove-VOC-and-eCO2-Gas-Sensor-for-Arduino-SGP30.html), 
-                     [compass](https://www.az-delivery.de/products/gy-271-kompassmodul-kompass-magnet-sensor-fuer-arduino-und-raspberry-pi), 
-                     [UV](https://www.berrybase.de/ml8511-digitales-uv-sensor-modul?number=GY-ML8511), 
-                     [spektral](https://www.sparkfun.com/products/14351)
-                     and [methane](https://www.amazon.de/HUABAN-2PCS-MQ-4-Gas-Methan-Sensormodul-Arduino/dp/B089SQ81HP)
-                     sensor modules
+### Tracking
+- Primary: GPS sensor module
+- Backup: [Spot Trace](https://www.findmespot.com/de-de/products-services/spot-trace)
 
-### cameras
+### Streaming
+- [LDF 2 WiFi antennas](https://mikrotik.com/product/ldf_2) for transmitting data and video during live stream.
+- [Pico APRS](https://www.wimo.com/de/picoaprs) for live sensor data transmission after WiFi range.
 
-- we are using [this](https://amzn.eu/d/bogfepb) webcam 5 times for a stunning view from different perspektives
-- for a better video quality we are using [this](https://shop.runcam.com/runcam-thumb-pro-w/) cam to through a plastic window to the side
+### Storage
+- Main: 512GB [micro SD card](https://www.amazon.de/Samsung-microSD-Class-Speicherkarte-Adapter/dp/B09FFFQ9KT/ref=sr_1_3) (also serves as boot drive for the Raspberry Pi).
+- Backup: External 512GB [USB stick](https://www.intenso.de/produkte/usb-sticks/speed-line/).
+- Runcam: Separate 256GB [micro SD card](https://www.amazon.de/SanDisk-Speicherkarte-Smartphones-Actionkameras-Übertragung/dp/B09X7CRKRZ/ref=sr_1_2).
 
-### tracking
+### Power Source
+- Chosen for weight-saving reasons: 20100mAh [power bank](https://www.amazon.de/XTPower®-XT-20000QC3-AO-PA-Powerbank-inkl-Netzteil/dp/B07ZT9FFZ7).
 
-- mainly we are using our gps sensor modul but as a backup we are useing the [spot trace](https://www.findmespot.com/de-de/products-services/spot-trace) 
-
-### streaming
-
-- for our live stream we are using the [LDF 2](https://mikrotik.com/product/ldf_2) wifi antannas for trannmitting the collcted data and video 
-- after they will runn out of range will will just be able to send data from the sensors live over the [pico aprs](https://www.wimo.com/de/picoaprs) 
-
-### storage
-- as our main storage we use a 512GB [micro sd card](https://www.amazon.de/Samsung-microSD-Class-Speicherkarte-Adapter/dp/B09FFFQ9KT/ref=sr_1_3) that doubles as the boot drive for the pi and as a backup we are using an external 512GB [USB stick](https://www.intenso.de/produkte/usb-sticks/speed-line/)
+### Capsule and Balloon
+- The [capsule](https://www.stratoflights.com/shop/styroporsonde/), protected by a 3D printed frame, contains all components.
+- We are using a helium-filled [balloon](https://www.stratoflights.com/shop/wetterballon-2000/) for the flight.
+- For safe descent, we are using a [parachute](https://www.stratoflights.com/shop/fallschirm/).
