@@ -15,3 +15,8 @@
                      and [methane](https://www.amazon.de/HUABAN-2PCS-MQ-4-Gas-Methan-Sensormodul-Arduino/dp/B089SQ81HP)
                      sensor modules
 
+### cameras
+
+- we are using [this](https://amzn.eu/d/bogfepb) webcam 5 times for a stunning view from different perspektives
+- for a better video quality we are using [this](https://shop.runcam.com/runcam-thumb-pro-w/) cam to throu a plastic window to the side
+
