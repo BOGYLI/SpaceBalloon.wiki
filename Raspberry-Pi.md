@@ -13,7 +13,7 @@ option: select wifi network and input password
 - update packages: `sudo apt update` and `sudo apt upgrade`
 
 - Clone repo with
-`git clone: https://github.com/BOGYLI/SpaceBalloon.git`
+`git clone https://github.com/BOGYLI/SpaceBalloon.git`
 
 ### setup
 
