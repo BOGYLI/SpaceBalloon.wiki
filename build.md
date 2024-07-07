@@ -18,5 +18,16 @@
 ### cameras
 
 - we are using [this](https://amzn.eu/d/bogfepb) webcam 5 times for a stunning view from different perspektives
-- for a better video quality we are using [this](https://shop.runcam.com/runcam-thumb-pro-w/) cam to throu a plastic window to the side
+- for a better video quality we are using [this](https://shop.runcam.com/runcam-thumb-pro-w/) cam to through a plastic window to the side
 
+### tracking
+
+- mainly we are using our gps sensor modul but as a backup we are useing the [spot trace](https://www.findmespot.com/de-de/products-services/spot-trace) 
+
+### streaming
+
+- for our live stream we are using the [LDF 2](https://mikrotik.com/product/ldf_2) wifi antannas for trannmitting the collcted data and video 
+- after they will runn out of range will will just be able to send data from the sensors live over the [pico aprs](https://www.wimo.com/de/picoaprs) 
+
+### storage
+- as our main storage we use a 512GB [micro sd card](https://www.amazon.de/Samsung-microSD-Class-Speicherkarte-Adapter/dp/B09FFFQ9KT/ref=sr_1_3) that doubles as the boot drive for the pi and as a backup we are using an external 512GB [USB stick](https://www.intenso.de/produkte/usb-sticks/speed-line/)
