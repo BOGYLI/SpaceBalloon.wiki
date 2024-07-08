@@ -27,7 +27,7 @@
 
 ### Storage
 - Main: 512GB [micro SD card](https://www.amazon.de/Samsung-microSD-Class-Speicherkarte-Adapter/dp/B09FFFQ9KT/ref=sr_1_3) (also serves as boot drive for the Raspberry Pi).
-- Backup: External 512GB [USB stick](https://www.intenso.de/produkte/usb-sticks/speed-line/).
+- Backup: External 512GB [USB stick](https://www.conrad.de/de/p/intenso-512gb-speed-line-usb-stick-512-gb-schwarz-3533493-usb-3-2-gen-1-3040624.htm).
 - Runcam: Separate 256GB [micro SD card](https://www.amazon.de/SanDisk-Speicherkarte-Smartphones-Actionkameras-Übertragung/dp/B09X7CRKRZ/ref=sr_1_2).
 
 ### Power Source
