@@ -1,15 +1,14 @@
-
 ### Raspberry Pi
 - We are using a [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) as the heart of our balloon.
 
 ### Sensors
 - Onboard sensors include:
-  - [GPS](https://www.sparkfun.com/products/15210)
-  - [Climate sensor](https://www.adafruit.com/product/4716)
-  - [CO₂ sensor](https://www.seeedstudio.com/Grove-VOC-and-eCO2-Gas-Sensor-for-Arduino-SGP30.html)
-  - [Compass module](https://www.az-delivery.de/products/gy-271-kompassmodul-kompass-magnet-sensor-fuer-arduino-und-raspberry-pi)
+  - [GPS](https://www.berrybase.de/sparkfun-qwiic-gps-breakout-chip-antenne-sam-m8q)
+  - [Climate sensor](https://www.berrybase.de/adafruit-ms8607-druck-feuchtigkeits-temperatur-pht-sensor)
+  - [CO₂ sensor](https://www.berrybase.de/seeed-grove-voc-und-eco2-gassensor-sgp30)
+  - [Compass module](https://www.amazon.de/AZDelivery-Kompassmodul-Kompass-Arduino-Raspberry/dp/B07QGTY9DH/)
   - [UV sensor](https://www.berrybase.de/ml8511-digitales-uv-sensor-modul?number=GY-ML8511)
-  - [Spectral sensor](https://www.sparkfun.com/products/14351)
+  - [Spectral sensor](https://www.berrybase.de/sparkfun-qwiic-spektralsensor-breakout-as7263-nir)
   - [Methane sensor](https://www.amazon.de/HUABAN-2PCS-MQ-4-Gas-Methan-Sensormodul-Arduino/dp/B089SQ81HP)
 
 ### Cameras
@@ -20,9 +19,10 @@
 ### Tracking
 - Primary: GPS sensor module
 - Backup: [Spot Trace](https://www.findmespot.com/de-de/products-services/spot-trace)
+  - **Note**: Includes Spot Trace Flex Basic plan (1 month, setup fee, and annual fee)
 
 ### Streaming
-- [LDF 2 WiFi antennas](https://mikrotik.com/product/ldf_2) for transmitting data and video during live stream.
+- [MikroTik LDF 2 WiFi antennas](https://mikrotik.com/product/ldf_2) for transmitting data and video during live stream.
 - [Pico APRS](https://www.wimo.com/de/picoaprs) for live sensor data transmission after WiFi range.
 
 ### Storage
@@ -37,3 +37,7 @@
 - The [capsule](https://www.stratoflights.com/shop/styroporsonde/), protected by a 3D printed frame, contains all components.
 - We are using a helium-filled [balloon](https://www.stratoflights.com/shop/wetterballon-2000/) for the flight.
 - For safe descent, we are using a [parachute](https://www.stratoflights.com/shop/fallschirm/).
+- Additional components:
+  - [Pressure reducer](https://www.amazon.de/dp/B00KPQ51IA/)
+  - [Special cord](https://www.stratoflights.com/shop/spezialschnur/)
+  - [Launch cord 30m](https://www.amazon.de/Abma-Cord-Paracord-Strängen-Fallschirmschnur（30M/dp/B08D39F6K2?th=1)
