@@ -12,4 +12,6 @@ There are two areas: the raspberry pi in the balloon and the ground setup. These
 - [Balloon](https://github.com/BOGYLI/SpaceBalloon/wiki/Balloon)
 - [Ground](https://github.com/BOGYLI/SpaceBalloon/wiki/Ground)
 
-### Cloud
+## Cloud architecture
+
+There are two dedicated cloud servers running in the Hetzner Cloud. The first one is a docker host without a desktop environment and and the second one contains a desktop OS, that is ready to be used with remote access.
