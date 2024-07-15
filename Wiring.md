@@ -1,20 +1,29 @@
-## sensors
-Using the i2c protocol with the following sensors
+# sensors
+## Using the i2c protocol with the following sensors
 
 ### bus 1
 gpio pins sda=2 scl=3
-- climate
-- spectral
-- thermal
+- climate (yellow=sda, green=scl, blue=ground, purple=3.3V)
+- spectral (brown=sda, black=scl, orange=ground, red=3.3V)
+- thermal (purpel=sda, green=scl, blue=ground, yellow=3.3V)
 
 ### bus 4
 gpio pins sda=5 scl=6
-- gps
+- gps (blue=sda, green=scl, white=ground, purple=3.3V)
 
 ### bus 5
 gpio pins sda=22 scl=23
-- co2
+- co2 (white=sda, yellow=scl, black=ground, red=3.3V)
 
 ### bus 6 
 gpio pins sda=12 scl=13
-- magnet
+- magnet (blue=sda, green=scl, yellow=ground, orange=3.3V)
+
+### bus 7  
+gpio pins sda=... scl=...
+- adc (green=sda, yellow=scl, orange=ground, red=3.3V)
+
+## Using an Analog to digital converter 
+
+- UV (brown=3.3V, red=ground, orange=out, yellow=en)
+- methane (white=3.3V, black=ground, brown=digital_out, red=analog_out)
