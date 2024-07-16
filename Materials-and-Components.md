@@ -32,6 +32,7 @@
 
 ### Power Source
 - Chosen for weight-saving reasons: 20100mAh [power bank](https://www.amazon.de/XTPower®-XT-20000QC3-AO-PA-Powerbank-inkl-Netzteil/dp/B07ZT9FFZ7).
+ We turn off the NB mode and turn on USB mode
 
 ### Capsule and Balloon
 - The [capsule](https://www.stratoflights.com/shop/styroporsonde/), protected by a 3D printed frame, contains all components.
