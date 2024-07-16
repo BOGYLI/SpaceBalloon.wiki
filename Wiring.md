@@ -21,7 +21,7 @@ gpio pins sda=12 scl=13
 - magnet (blue=sda, green=scl, yellow=ground, orange=3.3V)
 
 ### bus 7  
-gpio pins sda=... scl=...
+gpio pins sda=8 scl=7
 - adc (green=sda, yellow=scl, orange=ground, red=3.3V)
 
 ## Using an Analog to digital converter 
