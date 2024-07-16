@@ -3,6 +3,7 @@
 
 ### bus 1
 gpio pins sda=2 scl=3
+- multiplexer (grey=sda, purple=scl, blue=ground, white=3.3V)
 - climate (yellow=sda, green=scl, blue=ground, purple=3.3V)
 - spectral (brown=sda, black=scl, orange=ground, red=3.3V)
 - thermal (purpel=sda, green=scl, blue=ground, yellow=3.3V)
@@ -25,5 +26,5 @@ gpio pins sda=... scl=...
 
 ## Using an Analog to digital converter 
 
-- UV (brown=3.3V, red=ground, orange=out, yellow=en)
-- methane (white=3.3V, black=ground, brown=digital_out, red=analog_out)
+- uv (brown=3.3V, red=ground, orange=out, yellow=en)
+- methane (white=5V, black=ground, brown=digital_out, red=analog_out)
