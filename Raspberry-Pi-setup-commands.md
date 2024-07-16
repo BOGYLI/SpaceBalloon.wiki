@@ -1,9 +1,9 @@
 ### wifi
 
-- Wifi network connection:
+- WiFi network connection:
 `sudo nmtui`
 
-- Activate a connection,
+- activate a connection,
 option: select wifi network and input password
 
 ### get code and dependencies
@@ -18,12 +18,14 @@ option: select wifi network and input password
 ### configure interfaces
 
 - append the following lines to `/boot/firmware/config.txt` to activate software I2C
-`dtoverlay=i2c-gpio,bus=7,i2c_gpio_sda=8,i2c_gpio_scl=7`
-`dtoverlay=i2c-gpio,bus=6,i2c_gpio_sda=12,i2c_gpio_scl=13`
-`dtoverlay=i2c-gpio,bus=5,i2c_gpio_sda=22,i2c_gpio_scl=23`
-`dtoverlay=i2c-gpio,bus=4,i2c_gpio_sda=5,i2c_gpio_scl=6`
+```
+dtoverlay=i2c-gpio,bus=7,i2c_gpio_sda=8,i2c_gpio_scl=7
+dtoverlay=i2c-gpio,bus=6,i2c_gpio_sda=12,i2c_gpio_scl=13
+dtoverlay=i2c-gpio,bus=5,i2c_gpio_sda=22,i2c_gpio_scl=23
+dtoverlay=i2c-gpio,bus=4,i2c_gpio_sda=5,i2c_gpio_scl=6
 
-`dtparam=uart0=on`
+dtparam=uart0=on
+```
 
 ### setup
 
