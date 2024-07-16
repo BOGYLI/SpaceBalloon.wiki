@@ -26,5 +26,6 @@ gpio pins sda=... scl=...
 
 ## Using an Analog to digital converter 
 
-- uv (brown=3.3V, red=ground, orange=out, yellow=en)
-- methane (white=5V, black=ground, brown=digital_out, red=analog_out)
+- methane A0 (white=5V, black=ground, brown=digital_out, red=analog_out)
+- uv A1 (brown=3.3V, red=ground, orange=out, yellow=en)
+- voltage_ref A2
