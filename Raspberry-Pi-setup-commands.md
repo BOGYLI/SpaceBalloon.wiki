@@ -8,7 +8,7 @@ option: select wifi network and input password
 
 ### get code and dependencies
 
-- install basic packages: `sudo apt install git neovim python3-dev`
+- install basic packages: `sudo apt install git neovim python3-dev tcpdump wireguard ffmpeg`
 
 - update packages: `sudo apt update` and `sudo apt upgrade`
 
@@ -27,6 +27,27 @@ dtoverlay=i2c-gpio,bus=4,i2c_gpio_sda=5,i2c_gpio_scl=6
 dtparam=uart0=on
 ```
 
+- write the following VPN configuration to `/etc/wireguard/wg0.conf` (replace the keys accordingly)
+```
+[Interface]
+PrivateKey = #
+Address = 10.25.1.2/24
+
+[Peer]
+PublicKey = #
+AllowedIPs = 10.25.1.0/24,10.25.0.0/24
+Endpoint = server.balloon.nikogenia.de:51820
+PersistentKeepalive = 25
+```
+
+- enable the wireguard service with the following systemctl commands
+```
+sudo systemctl enable wg-quick@wg0.service
+sudo systemctl daemon-reload
+sudo systemctl start wg-quick@wg0
+sudo systemctl status wg-quick@wg0
+```
+
 ### setup
 
 - go to the code directory: `cd SpaceBalloon`
@@ -34,3 +55,5 @@ dtparam=uart0=on
 - setup environment: `sudo ./setup.sh`
 
 - create data directories: `sudo ./reset.sh`
+
+- start all services: `sudo ./startall.sh`
