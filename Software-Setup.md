@@ -1,4 +1,4 @@
-### wifi
+### WiFi
 
 - WiFi network connection:
 `sudo nmtui`
@@ -6,7 +6,7 @@
 - activate a connection,
 option: select wifi network and input password
 
-### get code and dependencies
+### Code and Dependencies
 
 - install basic packages: `sudo apt install git neovim python3-dev tcpdump wireguard ffmpeg`
 
