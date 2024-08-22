@@ -1,4 +1,4 @@
-## Using the i2c protocol with the following sensors
+## using the i2c protocol with the following sensors
 
 ### bus 1
 gpio pins sda=2 scl=3
@@ -23,7 +23,7 @@ gpio pins sda=12 scl=13
 gpio pins sda=8 scl=7
 - adc (green=sda, yellow=scl, orange=ground, red=3.3V)
 
-## Using an analog to digital converter (ADC)
+## using an analog to digital converter (ADC)
 
 - methane A0 (white=5V, black=ground, brown=digital_out, red=analog_out)
 - uv A1 (brown=3.3V, red=ground, orange=out, yellow=en)
