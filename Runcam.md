@@ -1,2 +1,4 @@
-## 256GB MicroSD Karte (A2 U3)
+## MicroSD Card
+Capacity: 256GB
+Specification: A2/U3
 Partition: exFAT
