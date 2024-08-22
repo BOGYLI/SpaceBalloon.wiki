@@ -4,4 +4,5 @@
 - partition: exFAT
 
 # Usage
-- manual: https://www.modell-hubschrauber.at/media/products/0492342001658391560.pdf
+manual: https://www.modell-hubschrauber.at/media/products/0492342001658391560.pdf
+![Runcam Controls](https://github.com/BOGYLI/SpaceBalloon/blob/main/docs/runcam-controls.jpg)
