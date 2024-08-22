@@ -3,7 +3,7 @@
 - specification: A2/U3
 - partition: exFAT
 
-## Usage
+## usage
 manual: https://www.modell-hubschrauber.at/media/products/0492342001658391560.pdf
 
 ![Runcam Controls](https://github.com/BOGYLI/SpaceBalloon/blob/main/docs/runcam-controls.jpg)
