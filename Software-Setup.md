@@ -8,7 +8,7 @@ option: select wifi network and input password
 
 ### Code and Dependencies
 
-- install basic packages: `sudo apt install git neovim python3-dev tcpdump wireguard ffmpeg`
+- install basic packages: `sudo apt install git neovim python3-dev tcpdump wireguard ffmpeg ntp`
 
 - update packages: `sudo apt update` and `sudo apt upgrade`
 
