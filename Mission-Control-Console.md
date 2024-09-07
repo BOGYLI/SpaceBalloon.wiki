@@ -1,4 +1,4 @@
-# Commands for Control Over the Internal Systems
+## Commands to Control Internal Systems
 
 - `h`: show help
 - `q`: quit
