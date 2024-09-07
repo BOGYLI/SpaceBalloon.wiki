@@ -1,4 +1,4 @@
-### WiFi
+## WiFi
 
 - WiFi network connection:
 `sudo nmtui`
@@ -6,7 +6,7 @@
 - activate a connection,
 option: select wifi network and input password
 
-### Code and Dependencies
+## Code and Dependencies
 
 - install basic packages: `sudo apt install git neovim python3-dev tcpdump wireguard ffmpeg ntp`
 
@@ -15,7 +15,7 @@ option: select wifi network and input password
 - clone repo with
 `git clone https://github.com/BOGYLI/SpaceBalloon.git`
 
-### Configure Interfaces
+## Configure Interfaces
 
 - append the following lines to `/boot/firmware/config.txt` to activate software I2C
 ```
@@ -48,7 +48,7 @@ sudo systemctl start wg-quick@wg0
 sudo systemctl status wg-quick@wg0
 ```
 
-### Space Balloon Software
+## Space Balloon Software
 
 - go to the code directory: `cd SpaceBalloon`
 
