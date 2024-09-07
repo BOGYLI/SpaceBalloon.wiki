@@ -15,7 +15,7 @@ option: select wifi network and input password
 - clone repo with
 `git clone https://github.com/BOGYLI/SpaceBalloon.git`
 
-### configure interfaces
+### Configure Interfaces
 
 - append the following lines to `/boot/firmware/config.txt` to activate software I2C
 ```
@@ -48,7 +48,7 @@ sudo systemctl start wg-quick@wg0
 sudo systemctl status wg-quick@wg0
 ```
 
-### setup
+### Space Balloon Software
 
 - go to the code directory: `cd SpaceBalloon`
 
