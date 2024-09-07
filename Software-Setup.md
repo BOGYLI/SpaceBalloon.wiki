@@ -15,6 +15,22 @@ option: select wifi network and input password
 - clone repo with
 `git clone https://github.com/BOGYLI/SpaceBalloon.git`
 
+- write the following bash alias configuration to `~/.bash_aliases`
+```
+splog() {
+    sudo journalctl -o cat -e -u balloon-$1.service
+}
+
+splogf() {
+    sudo journalctl -o cat -f -u balloon-$1.service
+}
+
+alias sp='cd ~/SpaceBalloon'
+```
+
+- reload aliases with
+`source ~/.bashrc`
+
 ## Configure Interfaces
 
 - append the following lines to `/boot/firmware/config.txt` to activate software I2C
