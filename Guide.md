@@ -33,7 +33,7 @@ alias sp='cd ~/SpaceBalloon'
 - reload aliases with
 `source ~/.bashrc`
 
-- setup rclone with `rclone config` and configure a remote called `hetzner` for the storage box
+- setup rclone with `sudo rclone config` and configure a remote called `hetzner` for the storage box
 
 ## Configure Interfaces
 
