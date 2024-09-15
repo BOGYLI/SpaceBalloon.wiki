@@ -33,6 +33,8 @@ alias sp='cd ~/SpaceBalloon'
 - reload aliases with
 `source ~/.bashrc`
 
+- setup rclone with `rclone config` and configure a remote called `hetzner` for the storage box
+
 ## Configure Interfaces
 
 - append the following lines to `/boot/firmware/config.txt` to activate software I2C
