@@ -17,7 +17,7 @@ option: select wifi network and input password
 - clone repo with
 `git clone https://github.com/BOGYLI/SpaceBalloon.git`
 
-- write the following bash alias configuration to `~/.bash_aliases`
+- add the following bash alias configuration to the end of `/etc/bash.bashrc`
 ```
 splog() {
     sudo journalctl -o cat -e -u balloon-$1.service
@@ -31,7 +31,7 @@ alias sp='cd ~/SpaceBalloon'
 ```
 
 - reload aliases with
-`source ~/.bashrc`
+`source /etc/bash.bashrc`
 
 - setup rclone with `sudo rclone config` and configure a remote called `hetzner` for the storage box
 
