@@ -10,7 +10,9 @@ option: select wifi network and input password
 
 ## Code and Dependencies
 
-- install basic packages: `sudo apt install git neovim python3-dev tcpdump wireguard ffmpeg ntp rclone`
+- add package repositories: `curl -s https://packagecloud.io/install/repositories/ookla/speedtest-cli/script.deb.sh | sudo bash`
+
+- install basic packages: `sudo apt install git neovim python3-dev tcpdump wireguard ffmpeg ntp rclone speedtest`
 
 - update packages: `sudo apt update` and `sudo apt upgrade`
 
