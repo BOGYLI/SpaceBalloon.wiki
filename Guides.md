@@ -73,6 +73,9 @@ sudo systemctl start wg-quick@wg0
 sudo systemctl status wg-quick@wg0
 ```
 
+- restart the system
+  `sudo reboot`
+
 ## Space Balloon Software
 
 - go to the code directory \
