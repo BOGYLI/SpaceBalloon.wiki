@@ -2,22 +2,24 @@
 
 ## WiFi
 
-- WiFi network connection:
-`sudo nmtui`
+- WiFi network connection \
+  `sudo nmtui`
 
-- activate a connection,
-option: select wifi network and input password
+- activate a connection, option: select wifi network and input password
 
 ## Code and Dependencies
 
-- add package repositories: `curl -s https://packagecloud.io/install/repositories/ookla/speedtest-cli/script.deb.sh | sudo bash`
+- add package repositories \
+  `curl -s https://packagecloud.io/install/repositories/ookla/speedtest-cli/script.deb.sh | sudo bash`
 
-- install basic packages: `sudo apt install git neovim python3-dev tcpdump wireguard ffmpeg ntp rclone speedtest sysbench`
+- install basic packages \
+  `sudo apt install git neovim python3-dev tcpdump wireguard ffmpeg ntp rclone speedtest sysbench`
 
-- update packages: `sudo apt update` and `sudo apt upgrade`
+- update packages \
+  `sudo apt update && sudo apt upgrade`
 
-- clone repo with
-`git clone https://github.com/BOGYLI/SpaceBalloon.git`
+- clone repository with \
+  `git clone https://github.com/BOGYLI/SpaceBalloon.git`
 
 - add the following bash alias configuration to the end of `/etc/bash.bashrc`
 ```
@@ -32,10 +34,11 @@ splogf() {
 alias sp='cd ~/SpaceBalloon'
 ```
 
-- reload aliases with
-`source /etc/bash.bashrc`
+- reload aliases with \
+  `source /etc/bash.bashrc`
 
-- setup rclone with `sudo rclone config` and configure a remote called `hetzner` for the storage box
+- setup rclone and configure a remote called `hetzner` for the storage box \
+  `sudo rclone config`
 
 ## Configure Interfaces
 
@@ -72,10 +75,16 @@ sudo systemctl status wg-quick@wg0
 
 ## Space Balloon Software
 
-- go to the code directory: `cd SpaceBalloon`
+- go to the code directory \
+  `cd SpaceBalloon`
 
-- setup environment: `sudo ./setup.sh`
+- setup environment \
+  `sudo ./setup.sh`
 
-- create data directories: `sudo ./reset.sh`
+- configure `config.yml` with secrets
 
-- start all services: `sudo ./startall.sh`
+- create data directories \
+  `sudo ./reset.sh`
+
+- start all services \
+  `sudo ./startall.sh`
