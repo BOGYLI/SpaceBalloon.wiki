@@ -1,4 +1,4 @@
-# Software
+# Raspberry Pi Software Setup
 
 ## WiFi
 
