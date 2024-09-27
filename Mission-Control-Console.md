@@ -43,3 +43,5 @@
 | `r stop [service]`                         | Stop a systemd service                                  |
 | `c[seconds]`                               | Set countdown to `seconds`                              |
 | `c [month];[day];[hour];[minute];[second]` | Set countdown to date and time                          |
+| `cs[seconds]`                              | Set stream countdown to `seconds`                       |
+| `cs [month];[day];[hour];[minute];[second]`| Set stream countdown to date and time                   |
