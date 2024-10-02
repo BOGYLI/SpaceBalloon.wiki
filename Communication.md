@@ -18,8 +18,8 @@ We are using MikroTik LDF 2 devices creating a point to point WiFi connection
 
 ### TP-Link
 192.168.25.1
-
-DHCP 192.168.25.100-192.168.25.200
+- Gateway (LTE 4G)
+- DHCP 192.168.25.100-192.168.25.200
 
 ### MikroTik - ground
 192.168.25.2
