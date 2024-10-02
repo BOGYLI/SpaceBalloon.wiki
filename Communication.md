@@ -16,8 +16,16 @@ Now you can try to receive some APRS packets. Good luck!
 ## WiFi Bridge
 We are using MikroTik LDF 2 devices creating a point to point WiFi connection
 
-### ground
-10.25.0.4
+### TP-Link
+192.168.25.1
 
-### balloon
-10.25.0.5
+DHCP 192.168.25.100-192.168.25.200
+
+### MikroTik - ground
+192.168.25.2
+
+### MikroTik - balloon
+192.168.25.3
+
+### Raspberry Pi
+192.168.25.4
