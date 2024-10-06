@@ -13,7 +13,7 @@
   `curl -s https://packagecloud.io/install/repositories/ookla/speedtest-cli/script.deb.sh | sudo bash`
 
 - install basic packages \
-  `sudo apt install git neovim python3-dev tcpdump wireguard ffmpeg ntp rclone speedtest sysbench ax25-tools ax25-apps`
+  `sudo apt install git neovim python3-dev tcpdump wireguard ffmpeg ntp rclone speedtest sysbench`
 
 - update packages \
   `sudo apt update && sudo apt upgrade`
