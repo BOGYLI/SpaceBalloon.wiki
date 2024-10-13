@@ -73,6 +73,8 @@ sudo systemctl start wg-quick@wg0
 sudo systemctl status wg-quick@wg0
 ```
 
+- append `panic=10` to `/boot/firmware/cmdline.txt` to activate kernel crash recovery
+
 - restart the system
   `sudo reboot`
 
