@@ -32,11 +32,11 @@ splogf() {
 }
 
 spt() {
-    sp
+    cd /home/maker/SpaceBalloon
     sudo tools/$1.sh
 }
 
-alias sp='cd ~/SpaceBalloon'
+alias sp='cd /home/maker/SpaceBalloon'
 ```
 
 - reload aliases with \
@@ -55,8 +55,6 @@ dtoverlay=i2c-gpio,bus=5,i2c_gpio_sda=22,i2c_gpio_scl=23
 dtoverlay=i2c-gpio,bus=4,i2c_gpio_sda=5,i2c_gpio_scl=6
 
 dtparam=uart0=on
-
-kernel.panic=10
 ```
 
 - write the following VPN configuration to `/etc/wireguard/wg0.conf` (replace the keys accordingly)
