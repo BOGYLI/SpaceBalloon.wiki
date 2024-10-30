@@ -1,4 +1,4 @@
-[Raspberry Pi Software Setup](#Raspberry Pi Software Setup)
+[Raspberry Pi Software Setup](#raspberry-pi-software-setup)
 
 # Raspberry Pi Software Setup
 
