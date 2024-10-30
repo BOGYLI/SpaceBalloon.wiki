@@ -1,3 +1,7 @@
+check the Raspberry Pi pinout with \
+`pinout` \
+or visit [pinout.xyz](https://pinout.xyz)
+
 ## using the i2c protocol with the following sensors
 
 ### bus 1
