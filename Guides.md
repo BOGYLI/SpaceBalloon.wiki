@@ -47,6 +47,10 @@ alias sp='cd /home/maker/SpaceBalloon'
 
 ## Configure Interfaces
 
+- append `panic=10 usbcore.autosuspend=-1` to `/boot/firmware/cmdline.txt` to activate kernel crash recovery
+
+- make sure I2C is enabled by uncommenting `dtparam=i2c_arm=on`
+
 - append the following lines to `/boot/firmware/config.txt` to activate software I2C
 ```
 dtoverlay=i2c-gpio,bus=7,i2c_gpio_sda=8,i2c_gpio_scl=7
@@ -55,6 +59,8 @@ dtoverlay=i2c-gpio,bus=5,i2c_gpio_sda=22,i2c_gpio_scl=23
 dtoverlay=i2c-gpio,bus=4,i2c_gpio_sda=5,i2c_gpio_scl=6
 
 dtparam=uart0=on
+
+usb_max_current_enable=1
 ```
 
 - write the following VPN configuration to `/etc/wireguard/wg0.conf` (replace the keys accordingly)
@@ -77,8 +83,6 @@ sudo systemctl daemon-reload
 sudo systemctl start wg-quick@wg0
 sudo systemctl status wg-quick@wg0
 ```
-
-- append `panic=10` to `/boot/firmware/cmdline.txt` to activate kernel crash recovery
 
 - restart the system
   `sudo reboot`
