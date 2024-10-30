@@ -2,6 +2,27 @@
 
 # Raspberry Pi Software Setup
 
+## Flashing
+
+- Use an external computer and insert the MicroSD card
+
+- Start Raspberry Pi Imager, select model `Raspberry Pi 5`, operating system `Raspberry Pi OS Lite (64-bit)` and your MicroSD card
+
+- Change your settings when prompted
+
+- Hostname: `spaceballoon`
+- Username: `maker`
+- Passwort: `********`
+
+- If you are not able to access the console directly, configure a WiFi connection first
+
+- Timezone: `Europe/Berlin`
+- Keyboard layout: `de`
+
+- Activate SSH access in the tab `Services`
+
+- Save settings and start flash
+
 ## WiFi
 
 - WiFi network connection \
