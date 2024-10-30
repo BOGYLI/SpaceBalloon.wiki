@@ -83,9 +83,6 @@ spt() {
 alias sp='cd /home/maker/SpaceBalloon'
 ```
 
-- reload aliases with \
-  `source /etc/bash.bashrc`
-
 - setup rclone and configure a remote called `hetzner` for the storage box \
   `sudo rclone config`
 
@@ -108,6 +105,14 @@ usb_max_current_enable=1
 ```
 
 - edit the bootloader with `sudo rpi-eeprom-config --edit` by adding the line `PSU_MAX_CURRENT=5000`
+
+- open the raspberry pi configuration \
+  `sudo raspi-config`
+
+  - navigate to `Interface Options` > `I2C`
+  - select `YES` to enable
+  - quit the menu
+
 
 - write the following VPN configuration to `/etc/wireguard/wg0.conf` (replace the keys accordingly)
 ```
