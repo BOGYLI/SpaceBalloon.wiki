@@ -63,6 +63,8 @@ dtparam=uart0=on
 usb_max_current_enable=1
 ```
 
+- edit the bootloader with `sudo rpi-eeprom-config --edit` by adding the line `PSU_MAX_CURRENT=5000`
+
 - write the following VPN configuration to `/etc/wireguard/wg0.conf` (replace the keys accordingly)
 ```
 [Interface]
