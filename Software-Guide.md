@@ -15,7 +15,7 @@
   `curl -s https://packagecloud.io/install/repositories/ookla/speedtest-cli/script.deb.sh | sudo bash`
 
 - install basic packages \
-  `sudo apt install git neovim python3-dev wireguard ffmpeg ntp rclone speedtest sysbench stress`
+  `sudo apt install git neovim python3-dev wireguard ffmpeg ntp rclone speedtest`
 
 - update packages \
   `sudo apt update && sudo apt upgrade`
