@@ -4,15 +4,14 @@
 
 ## Flashing
 
-- Use an external computer and insert the MicroSD card
-
-- Start Raspberry Pi Imager, select model `Raspberry Pi 5`, operating system `Raspberry Pi OS Lite (64-bit)` and your MicroSD card
-
-- Change your settings when prompted
-
-- Hostname: `spaceballoon`
-- Username: `maker`
-- Passwort: `********`
+- use an external computer and insert the MicroSD card
+- start Raspberry Pi Imager, select model `Raspberry Pi 5`, operating system `Raspberry Pi OS Lite (64-bit)` and your MicroSD card
+- change your settings when prompted
+- hostname: \
+  `spaceballoon`
+- username: \
+  `maker`
+- passwort: `********`
 
 - If you are not able to access the console directly, configure a WiFi connection first
 
@@ -23,12 +22,34 @@
 
 - Save settings and start flash
 
-## WiFi
+## Network
 
-- WiFi network connection \
+- Login to console directly or via SSH
+
+- Enter network configuration with \
   `sudo nmtui`
 
-- activate a connection, option: select wifi network and input password
+- select `Edit a connection` and edit `Wired connection`
+- profile name: \
+  `MikroTik`
+- IPv4 configuration: \
+  `Manual`
+- Addresses: \
+  `192.168.25.4`
+- Gateway: \
+  `192.168.25.1`
+- DNS servers: \
+  `1.1.1.1` \
+  `8.8.8.8`
+
+- save connection via OK
+
+- add a few WiFi hotspots as a backup recovery method
+
+- go back and use `Activate a connection` to make sure your ethernet connection is active
+
+- quit Network Manager TUI and verify your network setup \
+  `ifconfig`
 
 ## Code and Dependencies
 
