@@ -17,8 +17,8 @@ General information about the different technological areas can be found on the 
 - [Communication](https://github.com/BOGYLI/SpaceBalloon/wiki/Communication) connects our systems
 
 If you are looking for specific guides, you are welcome to visit them:
-- [Hardware Guide](/Hardware Guide)
-
+- [Hardware Guide](Hardware Guide)
+- [[Software Guide]]
 
 ## Technological architecture
 ![technological architecture](https://github.com/BOGYLI/SpaceBalloon/blob/main/resources/diagrams/architecture-technological.png "technological architecture")
