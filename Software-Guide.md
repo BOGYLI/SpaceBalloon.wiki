@@ -75,12 +75,14 @@ splogf() {
     sudo journalctl -o cat -f -u balloon-$1.service
 }
 
-spt() {
+sp() {
     cd /home/maker/SpaceBalloon
-    sudo tools/$1.sh
+    if [ -n "$1" ]; then
+        scriptname="$1"
+        shift
+        sudo tools/$scriptname.sh $@
+    fi
 }
-
-alias sp='cd /home/maker/SpaceBalloon'
 ```
 
 - setup rclone and configure a remote called `hetzner` for the storage box \
