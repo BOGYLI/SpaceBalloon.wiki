@@ -21,7 +21,7 @@ If you are looking for specific usage guides, you are welcome to visit them:
 - [[Software Guide]]
 
 ## Technological architecture
-![technological architecture](https://github.com/BOGYLI/SpaceBalloon/blob/main/resources/diagrams/architecture-technological.png "technological architecture")
+![technological architecture balloon](https://github.com/BOGYLI/SpaceBalloon/blob/main/resources/diagrams/tech-arch-balloon.png "technological architecture balloon")
 
 There are two areas: the raspberry pi in the balloon and the ground setup. These are connected in a slow but reliable and an experimental high bandwidth way. Read more about the APRS and WiFi Bridge communication and a detailed technological explanation on the following pages:
 
