@@ -4,11 +4,17 @@ All technological details will be documented here. If anything is missing,
 please do not hesitate to contact the authors [@Nikogenia](https://github.com/Nikogenia)
 and [@Valis World](https://github.com/valis-world). Thanks!
 
-A scientific paper is still in production will be published in the near future.
+A scientific paper is still work in progress and will be published in the near future.
 
-NOTE: THIS WIKI IS STILL IN PRODUCTION!
+_NOTE: THIS WIKI IS STILL IN PRODUCTION!_
 
 # Overview
+
+General information about the different technological areas can be found on the following pages:
+- [Balloon](https://github.com/BOGYLI/SpaceBalloon/wiki/Balloon) explains everything that rises to the sky
+- [Ground](https://github.com/BOGYLI/SpaceBalloon/wiki/Ground) takes a view on our mission control
+- [Cloud](https://github.com/BOGYLI/SpaceBalloon/wiki/Cloud) gives a taste of the server architecture
+- [Communication](https://github.com/BOGYLI/SpaceBalloon/wiki/Communication) connects our systems
 
 
 
@@ -17,9 +23,7 @@ NOTE: THIS WIKI IS STILL IN PRODUCTION!
 
 There are two areas: the raspberry pi in the balloon and the ground setup. These are connected in a slow but reliable and an experimental high bandwidth way. Read more about the APRS and WiFi Bridge communication and a detailed technological explanation on the following pages:
 
-- [Communication](https://github.com/BOGYLI/SpaceBalloon/wiki/Communication)
-- [Balloon](https://github.com/BOGYLI/SpaceBalloon/wiki/Balloon)
-- [Ground](https://github.com/BOGYLI/SpaceBalloon/wiki/Ground)
+
 
 ## Cloud architecture
 ![cloud architecture](https://github.com/BOGYLI/SpaceBalloon/blob/main/resources/diagrams/architecture-cloud.png "cloud architecture")
