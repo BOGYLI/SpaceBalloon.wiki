@@ -7,20 +7,19 @@
 - use an external computer and insert the MicroSD card
 - start Raspberry Pi Imager, select model `Raspberry Pi 5`, operating system `Raspberry Pi OS Lite (64-bit)` and your MicroSD card
 - change your settings when prompted
-- hostname: \
-  `spaceballoon`
-- username: \
-  `maker`
-- passwort: `********`
-
-- If you are not able to access the console directly, configure a WiFi connection first
-
-- Timezone: `Europe/Berlin`
-- Keyboard layout: `de`
-
-- Activate SSH access in the tab `Services`
-
-- Save settings and start flash
+  - hostname: \
+    `spaceballoon`
+  - username: \
+    `maker`
+  - password: \
+    `********`
+  - if you won't be able to access the console directly, configure a WiFi connection first
+  - timezone: \
+    `Europe/Berlin`
+  - keyboard layout: \
+  `de`
+- activate SSH access in the services tab`
+- save settings and start flash
 
 ## Network
 
