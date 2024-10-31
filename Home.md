@@ -11,13 +11,13 @@ _NOTE: THIS WIKI IS STILL IN PRODUCTION!_
 # Overview
 
 General information about the different technological areas can be found on the following pages:
-- [Balloon](https://github.com/BOGYLI/SpaceBalloon/wiki/Balloon) explains everything that rises to the sky
-- [Ground](https://github.com/BOGYLI/SpaceBalloon/wiki/Ground) takes a view on our mission control
-- [Cloud](https://github.com/BOGYLI/SpaceBalloon/wiki/Cloud) gives a taste of the server architecture
-- [Communication](https://github.com/BOGYLI/SpaceBalloon/wiki/Communication) connects our systems
+- [[Balloon]] explains everything that rises to the sky
+- [[Ground]] takes a view on our mission control
+- [[Cloud]] gives a taste of the server architecture
+- [[Communication]] connects all of our systems
 
-If you are looking for specific guides, you are welcome to visit them:
-- [Hardware Guide](Hardware Guide)
+If you are looking for specific usage guides, you are welcome to visit them:
+- [[Hardware Guide]]
 - [[Software Guide]]
 
 ## Technological architecture
