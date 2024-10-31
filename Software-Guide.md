@@ -17,37 +17,33 @@
   - timezone: \
     `Europe/Berlin`
   - keyboard layout: \
-  `de`
-- activate SSH access in the services tab`
+    `de`
+- activate SSH access in the services tab
 - save settings and start flash
+- remove MicroSD card when finished and insert into your Raspberry Pi
 
 ## Network
 
-- Login to console directly or via SSH
-
-- Enter network configuration with \
+- power on system
+- login to console directly or via SSH
+- open `Network Manager TUI` using \
   `sudo nmtui`
-
-- select `Edit a connection` and edit `Wired connection`
-- profile name: \
-  `MikroTik`
-- IPv4 configuration: \
-  `Manual`
-- Addresses: \
-  `192.168.25.4`
-- Gateway: \
-  `192.168.25.1`
-- DNS servers: \
-  `1.1.1.1` \
-  `8.8.8.8`
-
-- save connection via OK
-
-- add a few WiFi hotspots as a backup recovery method
-
-- go back and use `Activate a connection` to make sure your ethernet connection is active
-
-- quit Network Manager TUI and verify your network setup \
+  - select `Edit a connection` and edit `Wired connection`
+  - profile name: \
+    `MikroTik`
+  - IPv4 configuration: \
+    `Manual`
+    - addresses: \
+      `192.168.25.4`
+    - gateway: \
+      `192.168.25.1`
+    - DNS servers: \
+      `1.1.1.1` \
+      `8.8.8.8`
+  - save connection via OK
+  - optionally add a few WiFi hotspots as a backup recovery method
+  - go back and use `Activate a connection` to make sure the ethernet connection is active
+- quit `Network Manager TUI` and verify your network setup \
   `ifconfig`
 
 ## Code and Dependencies
