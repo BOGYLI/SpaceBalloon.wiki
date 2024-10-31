@@ -1,7 +1,14 @@
 Welcome to the Space Balloon Wiki!
 
-All technological details will be documented here. If anything is missing, please do not hesitate to contact the authors [@Nikogenia](https://github.com/Nikogenia) and 
-[@Valis World](https://github.com/valis-world). Thanks!
+All technological details will be documented here. If anything is missing,
+please do not hesitate to contact the authors [@Nikogenia](https://github.com/Nikogenia)
+and [@Valis World](https://github.com/valis-world). Thanks!
+
+A scientific paper is still in production will be published in the near future.
+
+# Overview
+
+
 
 ## Technological architecture
 ![technological architecture](https://github.com/BOGYLI/SpaceBalloon/blob/main/resources/diagrams/architecture-technological.png "technological architecture")
