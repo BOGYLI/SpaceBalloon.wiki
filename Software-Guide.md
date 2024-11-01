@@ -1,13 +1,16 @@
 [Raspberry Pi Software Setup](#raspberry-pi-software-setup)
 
-# udio Setup
+# Audio Setup
 
 ## Installation
 
 - open a terminal on the Windows machine
-- install ffmpeg with winget
+- install ffmpeg with winget \
   `winget install Gyan.FFmpeg`
-- 
+- find the name of the audio device input \
+  `ffmpeg -list_devices true -f dshow -i dummy`
+- start the stream (replace #DEVICE and #PASSWORD respectively) \
+  `ffmpeg -f dshow -i audio="#DEVICE" -acodec libopus -ab 64k -f mpegts "srt://server.balloon.nikogenia.de:8890?streamid=publish:audiomc:maker:#PASSWORD&latency=20"`
 
 # Raspberry Pi Software Setup
 
