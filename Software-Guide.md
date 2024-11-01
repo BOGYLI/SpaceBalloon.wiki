@@ -1,5 +1,14 @@
 [Raspberry Pi Software Setup](#raspberry-pi-software-setup)
 
+# udio Setup
+
+## Installation
+
+- open a terminal on the Windows machine
+- install ffmpeg with winget
+  `winget install Gyan.FFmpeg`
+- 
+
 # Raspberry Pi Software Setup
 
 ## Flashing
