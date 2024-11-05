@@ -1,8 +1,18 @@
-[Raspberry Pi](#rpi)
-  [Usage](#rpi-usage)
-    [Service Execution State](#rpi-usage-exe-state)
-  [Setup](#rpi-setup)
-    [Flashing](#rpi-setup-flashing)
+- [Raspberry Pi](#rpi)
+  - [Usage](#rpi-usage)
+    - [Service Execution](#rpi-usage-exe)
+    - [Service Autostart](#rpi-usage-autostart)
+    - [Manage Environment](#rpi-usage-env)
+    - [Manage Data Storage](#rpi-usage-data)
+    - [Debug Utilities](#rpi-usage-debug)
+    - [Backup](#rpi-usage-backup)
+  - [Setup](#rpi-setup)
+    - [Flashing](#rpi-setup-flashing)
+    - [Network](#rpi-setup-network)
+    - [Code and Dependencies](#rpi-setup-dependencies)
+    - [Configure Interfaces](#rpi-setup-interfaces)
+    - [Space Balloon Software](#rpi-setup-balloon)
+
 
 # Webcam Logic
 l: off \
@@ -66,22 +76,29 @@ command recv -> online
 ## Usage
 <a name="rpi-usage" />
 
-### Service Executation State
+### Service Execution
+<a name="rpi-usage-exe" />
 
 
 ### Service Autostart
+<a name="rpi-usage-autostart" />
 
 
-### Environment Management
+### Manage Environment
+<a name="rpi-usage-env" />
 
 
-### Data Management
+### Manage Data Storage
+<a name="rpi-usage-data" />
 
 
 ### Debug Utilities
+<a name="rpi-usage-debug" />
 
 
 ### Backup
+<a name="rpi-usage-backup" />
+
 
 ## Setup
 <a name="rpi-setup" />
