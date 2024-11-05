@@ -78,9 +78,14 @@ command recv -> online
 
 ## <a name="rpi-usage" />Usage
 
-The `sp` command does 2 things:
-- change directory to the `/home/maker/SpaceBalloon` repository
-- execute the tool script at `tools/name.sh` with `sudo` if an argument is provided
+- there should be a `Raspberry Pi OS Lite (64-bit)` running
+- default user is `maker`
+- SSH access is available under
+  - `ssh maker@192.168.25.4` (local network)
+  - `ssh maker@10.25.1.2` (VPN connection)
+- the `sp` command does 2 things
+  - change directory to the `/home/maker/SpaceBalloon` repository
+  - execute the tool script at `tools/name.sh` with `sudo` if an argument is provided
 
 Tool scripts are explained in the following sections.
 
