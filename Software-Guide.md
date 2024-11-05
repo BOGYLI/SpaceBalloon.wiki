@@ -58,8 +58,12 @@ command recv -> online
 
 # Raspberry Pi
 
-## Flashing
+## Usage
 
+
+## Setup
+
+### Flashing
 - use an external computer and insert the MicroSD card
 - start Raspberry Pi Imager, select model `Raspberry Pi 5`, operating system `Raspberry Pi OS Lite (64-bit)` and your MicroSD card
 - change your settings when prompted
@@ -78,8 +82,7 @@ command recv -> online
 - save settings and start flash
 - remove MicroSD card when finished and insert into your Raspberry Pi
 
-## Network
-
+### Network
 - power on system
 - login to console directly or via SSH
 - open Network Manager TUI using \
@@ -102,20 +105,15 @@ command recv -> online
 - quit menu and verify your network setup \
   `ifconfig`
 
-## Code and Dependencies
-
+### Code and Dependencies
 - add package repositories \
   `curl -s https://packagecloud.io/install/repositories/ookla/speedtest-cli/script.deb.sh | sudo bash`
-
 - install basic packages \
   `sudo apt install git neovim python3-dev wireguard ffmpeg ntp rclone speedtest`
-
 - update packages \
   `sudo apt update && sudo apt upgrade`
-
 - clone repository with \
   `git clone https://github.com/BOGYLI/SpaceBalloon.git`
-
 - add the following bash alias configuration to the end of `/etc/bash.bashrc`
 ```
 splog() {
@@ -135,16 +133,13 @@ sp() {
     fi
 }
 ```
-
 - setup rclone and configure a remote called `hetzner` for the storage box \
   `sudo rclone config`
 
 ## Configure Interfaces
 
 - append `panic=10 usbcore.autosuspend=-1` to `/boot/firmware/cmdline.txt` to activate kernel crash recovery
-
 - make sure I2C is enabled by uncommenting `dtparam=i2c_arm=on`
-
 - append the following lines to `/boot/firmware/config.txt` to activate software I2C
 ```
 dtoverlay=i2c-gpio,bus=7,i2c_gpio_sda=8,i2c_gpio_scl=7
@@ -156,53 +151,41 @@ dtparam=uart0=on
 
 usb_max_current_enable=1
 ```
-
 - edit the bootloader with `sudo rpi-eeprom-config --edit` by adding the line `PSU_MAX_CURRENT=5000`
-
-- open the raspberry pi configuration \
+- open the Raspberry Pi configuration \
   `sudo raspi-config`
-
   - navigate to `Interface Options` > `I2C`
   - select `YES` to enable
   - quit the menu
-
-
-- write the following VPN configuration to `/etc/wireguard/wg0.conf` (replace the keys accordingly)
+- write the following VPN configuration to `/etc/wireguard/wg0.conf` (replace `#KEY1` and `#KEY2` accordingly)
 ```
 [Interface]
-PrivateKey = #
+PrivateKey = #KEY1
 Address = 10.25.1.2/24
 
 [Peer]
-PublicKey = #
+PublicKey = #KEY2
 AllowedIPs = 10.25.1.0/24,10.25.0.0/24
 Endpoint = server.balloon.nikogenia.de:51820
 PersistentKeepalive = 25
 ```
-
-- enable the wireguard service with the following systemctl commands
+- enable the Wireguard service with the following systemctl commands
 ```
 sudo systemctl enable wg-quick@wg0.service
 sudo systemctl daemon-reload
 sudo systemctl start wg-quick@wg0
 sudo systemctl status wg-quick@wg0
 ```
-
 - restart the system
   `sudo reboot`
 
-## Space Balloon Software
-
+### Space Balloon Software
 - go to the code directory \
   `cd SpaceBalloon`
-
 - setup environment \
   `sudo ./setup.sh`
-
 - configure `config.yml` with secrets
-
 - create data directories \
   `sudo ./reset.sh`
-
 - start all services \
   `sudo ./startall.sh`
