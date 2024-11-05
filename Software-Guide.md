@@ -225,12 +225,13 @@ sudo systemctl status wg-quick@wg0
 
 ### <a name="rpi-setup-balloon" />Space Balloon Software
 
+- this is a quick start summary
+- all operations in detail can be lookup up in the [usage guide](#rpi-usage)
 - setup environment \
   `sp setup`
-- configure `config.yml` with secrets
+- configure `config.yml` with secrets (more details [here](#rpi-config)
 - create data directories \
   `sp reset`
 - start all services \
   `sp startall`
 - everything should be running now
-- the [usage guide](#rpi-usage) explains any further operation in detail
