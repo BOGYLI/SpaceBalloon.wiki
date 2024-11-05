@@ -229,7 +229,7 @@ sudo systemctl status wg-quick@wg0
 - all operations in detail can be lookup up in the [usage guide](#rpi-usage)
 - setup environment \
   `sp setup`
-- configure `config.yml` with secrets (more details [here](#rpi-config)
+- configure `config.yml` with secrets (more details [here](#rpi-config))
 - create data directories \
   `sp reset`
 - start all services \
