@@ -1,8 +1,8 @@
-[Raspberry Pi](#rpi)
-- [Usage](#rpi-usage)
-  - [Service Execution State](#rpi-usage-exe-state)
-- [Setup](#rpi-setup)
-  - [Flashing](#rpi-setup-flashing)
+- [Raspberry Pi](#rpi)
+  - [Usage](#rpi-usage)
+    - [Service Execution State](#rpi-usage-exe-state)
+  - [Setup](#rpi-setup)
+    - [Flashing](#rpi-setup-flashing)
 
 # Webcam Logic
 l: off \
@@ -88,6 +88,7 @@ command recv -> online
 
 ### Flashing
 <a name="rpi-setup-flashing" />
+
 - use an external computer and insert the MicroSD card
 - start Raspberry Pi Imager, select model `Raspberry Pi 5`, operating system `Raspberry Pi OS Lite (64-bit)` and your MicroSD card
 - change your settings when prompted
@@ -106,8 +107,10 @@ command recv -> online
 - save settings and start flash
 - remove MicroSD card when finished and insert into your Raspberry Pi
 
+
 ### Network
 <a name="rpi-setup-network" />
+
 - power on system
 - login to console directly or via SSH
 - open Network Manager TUI using \
@@ -130,8 +133,10 @@ command recv -> online
 - quit menu and verify your network setup \
   `ifconfig`
 
+
 ### Code and Dependencies
 <a name="rpi-setup-dependencies" />
+
 - add package repositories \
   `curl -s https://packagecloud.io/install/repositories/ookla/speedtest-cli/script.deb.sh | sudo bash`
 - install basic packages \
@@ -162,8 +167,10 @@ sp() {
 - setup rclone and configure a remote called `hetzner` for the storage box \
   `sudo rclone config`
 
+
 ### Configure Interfaces
 <a name="rpi-setup-interfaces" />
+
 - append `panic=10 usbcore.autosuspend=-1` to `/boot/firmware/cmdline.txt` to activate kernel crash recovery
 - make sure I2C is enabled by uncommenting `dtparam=i2c_arm=on`
 - append the following lines to `/boot/firmware/config.txt` to activate software I2C
@@ -205,8 +212,10 @@ sudo systemctl status wg-quick@wg0
 - restart the system
   `sudo reboot`
 
+
 ### Space Balloon Software
 <a name="rpi-setup-balloon" />
+
 - setup environment \
   `sp setup`
 - configure `config.yml` with secrets
