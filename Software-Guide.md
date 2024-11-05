@@ -22,7 +22,31 @@ command recv -> online
 
 # Audio Setup
 
-## Installation
+## Publisher
+
+### Setup
+
+- install the latest version of OBS Studio on the Windows 11 machine
+- create a new profile and scene collection
+- open settings
+  - go to the `Stream` tab
+    - platform \
+      `Custom`
+    - server \
+      `srt://server.balloon.nikogenia.de:8890`
+    - streamid (replace #PASSWORD respectively) \
+      `publish:audiomc:maker:#PASSWORD`
+  - visit the `Audio` tab
+    - make sure the right microphone is configured as an input
+    - scroll down to the `Hotkeys` section and enable `Push-To-Talk` for the correct audio device
+  - take a look at the `Hotkeys` tab
+    - scroll down to your audio device and input a key for `Push-To-Talk`
+  - click `Okay` to exit the settings
+
+### Usage
+
+
+## FFmpeg (OLD)
 
 - open a terminal on the Windows machine
 - install ffmpeg with winget \
