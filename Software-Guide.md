@@ -165,14 +165,15 @@ _Note that the prefix `balloon-` and suffix `.service` are added automatically!_
 
 ### <a name="rpi-usage-backup" />Backup
 
-Method 1: USB drive (quite fast)
-- have an storage device formatted as `exFat` ready
+Method 1: USB drive (quite fast, recommended)
+- make sure you have physical access to the hardware
+- have an storage device formatted as `exFAT` prepared
 - start backup procedure \
   `sp backup`
 - follow the instructions
 
 Method 2: SSH over WiFi (very slow, only use if necessary)
-- open terminal on Windows machine connected to the network
+- open a terminal on a Windows machine connected to the network
 - make sure SSH access is possible
 - navigate to the repository and into the `tools` folder
 - start backup procedure \
@@ -183,6 +184,7 @@ Method 2: SSH over WiFi (very slow, only use if necessary)
 ## <a name="rpi-setup" />Setup
 
 The following steps are useful to make a full production instance of the software on board.
+
 
 ### <a name="rpi-setup-flashing" />Flashing
 
