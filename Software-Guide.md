@@ -72,16 +72,15 @@ command recv -> online
 - start the stream (replace #DEVICE and #PASSWORD respectively) \
   `ffmpeg -f dshow -i audio="#DEVICE" -acodec libopus -ab 64k -f mpegts "srt://server.balloon.nikogenia.de:8890?streamid=publish:audiomc:maker:#PASSWORD&latency=20"`
 
-# <a name="rpi"/>Raspberry Pi
+# <a name="rpi" />Raspberry Pi
 
-##<a name="rpi-usage"/> Usage
+## <a name="rpi-usage" />Usage
 
-### Service Execution
-<a name="rpi-usage-exe" />
+### <a name="rpi-usage-exe" />Service Execution
 
 
-### Service Autostart
-<a name="rpi-usage-autostart" />
+### <a name="rpi-usage-autostart" />Service Autostart
+
 
 
 ### Manage Environment
