@@ -56,7 +56,7 @@ command recv -> online
 - start the stream (replace #DEVICE and #PASSWORD respectively) \
   `ffmpeg -f dshow -i audio="#DEVICE" -acodec libopus -ab 64k -f mpegts "srt://server.balloon.nikogenia.de:8890?streamid=publish:audiomc:maker:#PASSWORD&latency=20"`
 
-# Raspberry Pi Software Setup
+# Raspberry Pi
 
 ## Flashing
 
@@ -74,7 +74,7 @@ command recv -> online
     `Europe/Berlin`
   - keyboard layout: \
     `de`
-- activate SSH access in the services tab
+- activate SSH access in the tab `Services`
 - save settings and start flash
 - remove MicroSD card when finished and insert into your Raspberry Pi
 
@@ -82,7 +82,7 @@ command recv -> online
 
 - power on system
 - login to console directly or via SSH
-- open `Network Manager TUI` using \
+- open Network Manager TUI using \
   `sudo nmtui`
   - select `Edit a connection` and edit `Wired connection`
   - profile name: \
@@ -99,7 +99,7 @@ command recv -> online
   - save connection via OK
   - optionally add a few WiFi hotspots as a backup recovery method
   - go back and use `Activate a connection` to make sure the ethernet connection is active
-- quit `Network Manager TUI` and verify your network setup \
+- quit menu and verify your network setup \
   `ifconfig`
 
 ## Code and Dependencies
