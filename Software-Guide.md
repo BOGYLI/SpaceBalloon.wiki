@@ -8,6 +8,7 @@ This is a big collection of various guides for different software operations. Us
     - [Manage Data Storage](#rpi-usage-data)
     - [Debug Utilities](#rpi-usage-debug)
     - [Backup](#rpi-usage-backup)
+  - [Configuration](#rpi-config)
   - [Setup](#rpi-setup)
     - [Flashing](#rpi-setup-flashing)
     - [Network](#rpi-setup-network)
@@ -72,6 +73,7 @@ command recv -> online
 - start the stream (replace #DEVICE and #PASSWORD respectively) \
   `ffmpeg -f dshow -i audio="#DEVICE" -acodec libopus -ab 64k -f mpegts "srt://server.balloon.nikogenia.de:8890?streamid=publish:audiomc:maker:#PASSWORD&latency=20"`
 
+
 # <a name="rpi" />Raspberry Pi
 
 ## <a name="rpi-usage" />Usage
@@ -82,28 +84,23 @@ command recv -> online
 ### <a name="rpi-usage-autostart" />Service Autostart
 
 
-
-### Manage Environment
-<a name="rpi-usage-env" />
+### <a name="rpi-usage-env" />Manage Environment
 
 
-### Manage Data Storage
-<a name="rpi-usage-data" />
+### <a name="rpi-usage-data" />Manage Data Storage
 
 
-### Debug Utilities
-<a name="rpi-usage-debug" />
+
+### <a name="rpi-usage-debug" />Debug Utilities
 
 
-### Backup
-<a name="rpi-usage-backup" />
+
+### <a name="rpi-usage-backup" />Backup
 
 
-## Setup
-<a name="rpi-setup" />
+## <a name="rpi-setup" />Setup
 
-### Flashing
-<a name="rpi-setup-flashing" />
+### <a name="rpi-setup-flashing" />Flashing
 
 - use an external computer and insert the MicroSD card
 - start Raspberry Pi Imager, select model `Raspberry Pi 5`, operating system `Raspberry Pi OS Lite (64-bit)` and your MicroSD card
@@ -124,8 +121,7 @@ command recv -> online
 - remove MicroSD card when finished and insert into your Raspberry Pi
 
 
-### Network
-<a name="rpi-setup-network" />
+### <a name="rpi-setup-network" />Network
 
 - power on system
 - login to console directly or via SSH
@@ -150,8 +146,7 @@ command recv -> online
   `ifconfig`
 
 
-### Code and Dependencies
-<a name="rpi-setup-dependencies" />
+### <a name="rpi-setup-dependencies" />Code and Dependencies
 
 - add package repositories \
   `curl -s https://packagecloud.io/install/repositories/ookla/speedtest-cli/script.deb.sh | sudo bash`
@@ -184,8 +179,7 @@ sp() {
   `sudo rclone config`
 
 
-### Configure Interfaces
-<a name="rpi-setup-interfaces" />
+### <a name="rpi-setup-interfaces" />Configure Interfaces
 
 - append `panic=10 usbcore.autosuspend=-1` to `/boot/firmware/cmdline.txt` to activate kernel crash recovery
 - make sure I2C is enabled by uncommenting `dtparam=i2c_arm=on`
@@ -229,8 +223,7 @@ sudo systemctl status wg-quick@wg0
   `sudo reboot`
 
 
-### Space Balloon Software
-<a name="rpi-setup-balloon" />
+### <a name="rpi-setup-balloon" />Space Balloon Software
 
 - setup environment \
   `sp setup`
