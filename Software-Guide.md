@@ -1,8 +1,8 @@
-- [Raspberry Pi](#rpi)
-  - [Usage](#rpi-usage)
-    - [Service Execution State](#rpi-usage-exe-state)
-  - [Setup](#rpi-setup)
-    - [Flashing](#rpi-setup-flashing)
+[Raspberry Pi](#rpi)
+  [Usage](#rpi-usage)
+    [Service Execution State](#rpi-usage-exe-state)
+  [Setup](#rpi-setup)
+    [Flashing](#rpi-setup-flashing)
 
 # Webcam Logic
 l: off \
