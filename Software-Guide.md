@@ -102,11 +102,39 @@ Tool scripts are explained in the following sections.
 
 _Note that the prefix `balloon-` and suffix `.service` are added automatically!_
 
+
 ### <a name="rpi-usage-autostart" />Service Autostart
+
+- enable autostart for all services \
+  `sp enable`
+- enable autostart for a specific service (replace `#SERVICE` with the service name) \
+  `sp enable #SERVICE`
+- disable autostart for all services \
+  `sp disable`
+- disable autostart for a specific service (replace `#SERVICE` with the service name) \
+  `sp disable #SERVICE`
+
+_Note that the prefix `balloon-` and suffix `.service` are added automatically!_
 
 
 ### <a name="rpi-usage-env" />Environment
 
+- `sp setup` handles the following actions
+  - creation of the Python virtual environment
+  - installation of required packages
+  - removal of old service files
+  - registration of new service files
+  - reloading systemd
+  - service autostart
+  - creation of the configuration file
+- configuration in `config.yml` is required afterwards (more details [here](#rpi-config))
+- the next step would be [data storage](#rpi-usage-data) initialization
+- should you change your mind `sp uninstall` does almost the opposite
+  - removal of service files
+  - reloading systemd
+  - deletion of the Python virtual environment
+  - deletion of the configuration file
+  - deletion of the data storage
 
 ### <a name="rpi-usage-data" />Data Storage
 
