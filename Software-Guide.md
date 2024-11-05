@@ -4,8 +4,8 @@ This is a big collection of various guides for different software operations. Us
   - [Usage](#rpi-usage)
     - [Service Execution](#rpi-usage-exe)
     - [Service Autostart](#rpi-usage-autostart)
-    - [Manage Environment](#rpi-usage-env)
-    - [Manage Data Storage](#rpi-usage-data)
+    - [Environment](#rpi-usage-env)
+    - [Data Storage](#rpi-usage-data)
     - [Debug Utilities](#rpi-usage-debug)
     - [Backup](#rpi-usage-backup)
   - [Configuration](#rpi-config)
@@ -13,7 +13,7 @@ This is a big collection of various guides for different software operations. Us
     - [Flashing](#rpi-setup-flashing)
     - [Network](#rpi-setup-network)
     - [Code and Dependencies](#rpi-setup-dependencies)
-    - [Configure Interfaces](#rpi-setup-interfaces)
+    - [Interfaces](#rpi-setup-interfaces)
     - [Space Balloon Software](#rpi-setup-balloon)
 
 
@@ -84,10 +84,10 @@ command recv -> online
 ### <a name="rpi-usage-autostart" />Service Autostart
 
 
-### <a name="rpi-usage-env" />Manage Environment
+### <a name="rpi-usage-env" />Environment
 
 
-### <a name="rpi-usage-data" />Manage Data Storage
+### <a name="rpi-usage-data" />Data Storage
 
 
 
@@ -179,7 +179,7 @@ sp() {
   `sudo rclone config`
 
 
-### <a name="rpi-setup-interfaces" />Configure Interfaces
+### <a name="rpi-setup-interfaces" />Interfaces
 
 - append `panic=10 usbcore.autosuspend=-1` to `/boot/firmware/cmdline.txt` to activate kernel crash recovery
 - make sure I2C is enabled by uncommenting `dtparam=i2c_arm=on`
