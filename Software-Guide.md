@@ -58,6 +58,7 @@ command recv -> online
 
 # Raspberry Pi
 
+<a name="raspberry-pi-usage">
 ## Usage
 
 
@@ -188,4 +189,4 @@ sudo systemctl status wg-quick@wg0
 - start all services \
   `sp startall`
 - everything should be running now
-- the [usage guide](#usage) explains any further operation in detail
+- the [usage guide](#raspberry-pi-usage) explains any further operation in detail
