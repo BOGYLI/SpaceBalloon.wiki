@@ -180,12 +180,12 @@ sudo systemctl status wg-quick@wg0
   `sudo reboot`
 
 ### Space Balloon Software
-- go to the code directory \
-  `cd SpaceBalloon`
 - setup environment \
-  `sudo ./setup.sh`
+  `sp setup`
 - configure `config.yml` with secrets
 - create data directories \
-  `sudo ./reset.sh`
+  `sp reset`
 - start all services \
-  `sudo ./startall.sh`
+  `sp startall`
+- everything should be running now
+- the [usage guide](#usage) explains any further operation in detail
