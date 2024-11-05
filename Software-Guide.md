@@ -136,15 +136,48 @@ _Note that the prefix `balloon-` and suffix `.service` are added automatically!_
   - deletion of the configuration file
   - deletion of the data storage
 
+_WARNING: BE AWARE OF WHAT YOU ARE DOING AND READ EVERYTHING CAREFULLY BEFORE COMMAND EXECUTION!_
+
+
 ### <a name="rpi-usage-data" />Data Storage
 
+- all data is stored in the `data` directory
+- sensor data is written to CSV files in `sensor`
+- photos and videos are available in `video` and the individual camera folder like `cam0`
+- to prepare this structure use \
+  `sp reset`
+- existing data will be all removed on reset making this a destructive action
+
+_WARNING: BE AWARE OF WHAT YOU ARE DOING AND READ EVERYTHING CAREFULLY BEFORE COMMAND EXECUTION!_
 
 
 ### <a name="rpi-usage-debug" />Debug Utilities
 
+- view the latest systemd logs of a service (replace `#SERVICE` with the service name) \
+  `splog #SERVICE`
+- make it follow on updates (replace `#SERVICE` with the service name) \
+  `splogf #SERVICE`
+- go through the logs of all services one by one
+  `sp logall`
+
+_Note that the prefix `balloon-` and suffix `.service` are added automatically!_
 
 
 ### <a name="rpi-usage-backup" />Backup
+
+Method 1: USB drive (quite fast)
+- have an storage device formatted as `exFat` ready
+- start backup procedure \
+  `sp backup`
+- follow the instructions
+
+Method 2: SSH over WiFi (very slow, only use if necessary)
+- open terminal on Windows machine connected to the network
+- make sure SSH access is possible
+- navigate to the repository and into the `tools` folder
+- start backup procedure \
+  `backup.bat`
+- follow the instructions
 
 
 ## <a name="rpi-setup" />Setup
