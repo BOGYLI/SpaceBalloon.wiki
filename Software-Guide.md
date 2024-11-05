@@ -58,9 +58,26 @@ command recv -> online
 
 # Raspberry Pi
 
-<a name="raspberry-pi-usage" /> \
 ## Usage
+<a name="raspberry-pi-usage" />
+fsfs
 
+### Service Executation State
+
+
+### Service Autostart
+
+
+### Environment Management
+
+
+### Data Management
+
+
+### Debug Utilities
+
+
+### Backup
 
 ## Setup
 
