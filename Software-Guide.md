@@ -1,6 +1,5 @@
-This is a big collection of various guides for different software operations. Use the table of contents to navigate!
+This is a big collection of various guides for different software operations. Use the links below to navigate!
 
-# Table of Contents
 - [Raspberry Pi](#rpi)
   - [Usage](#rpi-usage)
     - [Service Execution](#rpi-usage-exe)
