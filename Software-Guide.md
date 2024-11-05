@@ -78,6 +78,11 @@ command recv -> online
 
 ## <a name="rpi-usage" />Usage
 
+- the `sp` command does 2 things:
+  - change directory to the `/home/maker/SpaceBalloon` repository
+  - execute the tool script at `tools/name.sh` with `sudo` if an argument is provided
+- tool scripts are explained in the following sections
+
 ### <a name="rpi-usage-exe" />Service Execution
 
 
@@ -100,10 +105,12 @@ command recv -> online
 
 ## <a name="rpi-setup" />Setup
 
+- the following steps are useful to make a full production instance of the software on board
+
 ### <a name="rpi-setup-flashing" />Flashing
 
 - use an external computer and insert the MicroSD card
-- start Raspberry Pi Imager, select model `Raspberry Pi 5`, operating system `Raspberry Pi OS Lite (64-bit)` and your MicroSD card
+- start [Raspberry Pi Imager](https://www.raspberrypi.com/software/), select model `Raspberry Pi 5`, operating system `Raspberry Pi OS Lite (64-bit)` and your MicroSD card
 - change your settings when prompted
   - hostname: \
     `spaceballoon`
