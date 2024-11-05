@@ -78,13 +78,29 @@ command recv -> online
 
 ## <a name="rpi-usage" />Usage
 
-- the `sp` command does 2 things:
-  - change directory to the `/home/maker/SpaceBalloon` repository
-  - execute the tool script at `tools/name.sh` with `sudo` if an argument is provided
-- tool scripts are explained in the following sections
+The `sp` command does 2 things:
+- change directory to the `/home/maker/SpaceBalloon` repository
+- execute the tool script at `tools/name.sh` with `sudo` if an argument is provided
+
+Tool scripts are explained in the following sections.
+
 
 ### <a name="rpi-usage-exe" />Service Execution
 
+- start all services \
+  `sp start`
+- start a specific service (replace `#SERVICE` with the service name) \
+  `sp start #SERVICE`
+- stop all services \
+  `sp stop`
+- stop a specific service (replace `#SERVICE` with the service name) \
+  `sp stop #SERVICE`
+- restart all services \
+  `sp restart`
+- restart a specific service (replace `#SERVICE` with the service name) \
+  `sp restart #SERVICE`
+
+_Note that the prefix `balloon-` and suffix `.service` are added automatically!_
 
 ### <a name="rpi-usage-autostart" />Service Autostart
 
@@ -105,7 +121,7 @@ command recv -> online
 
 ## <a name="rpi-setup" />Setup
 
-- the following steps are useful to make a full production instance of the software on board
+The following steps are useful to make a full production instance of the software on board.
 
 ### <a name="rpi-setup-flashing" />Flashing
 
