@@ -80,9 +80,11 @@ command recv -> online
 
 - there should be a `Raspberry Pi OS Lite (64-bit)` running
 - default user is `maker`
-- SSH access is available under
-  - `ssh maker@192.168.25.4` (local network)
-  - `ssh maker@10.25.1.2` (VPN connection)
+- SSH access
+  - local network \
+    `ssh maker@192.168.25.4`
+  - VPN connection \
+    `ssh maker@10.25.1.2`
 - the `sp` command does 2 things
   - change directory to the `/home/maker/SpaceBalloon` repository
   - execute the tool script at `tools/name.sh` with `sudo` if an argument is provided
