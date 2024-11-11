@@ -244,7 +244,7 @@ The following steps are useful to make a full production instance of the softwar
 - add package repositories \
   `curl -s https://packagecloud.io/install/repositories/ookla/speedtest-cli/script.deb.sh | sudo bash`
 - install basic packages \
-  `sudo apt install git neovim python3-dev wireguard ffmpeg ntp rclone speedtest`
+  `sudo apt install git neovim python3-dev wireguard ffmpeg ntp rclone speedtest i2c-tools`
 - update packages \
   `sudo apt update && sudo apt upgrade`
 - clone repository with \
