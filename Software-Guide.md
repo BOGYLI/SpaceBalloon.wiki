@@ -211,7 +211,9 @@ To edit please use
 
 ### <a name="rpi-config-climate" />Climate
 
-`sea_level_pressure: 1013.25`
+```
+sea_level_pressure: 1013.25
+```
 - this value needs to be adjusted a few hours before launch
 - open this [map](https://zoom.earth/maps/pressure/#view=47.625005,9.798937,9z)
 - search for your location and read the current pressure conditions
@@ -232,7 +234,7 @@ bus:
 - there is usually no need to change this
 
 
-### <a name="rpi-config-i2c" />Intervals and Timeouts
+### <a name="rpi-config-durations" />Intervals and Timeouts
 
 ```
 interval:
@@ -267,6 +269,7 @@ interval:
   cam_cycle: 120
   live_mode_stop: 20
 ```
+- the debug intervals 
 
 
 ## <a name="rpi-setup" />Setup
