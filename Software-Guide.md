@@ -265,11 +265,21 @@ interval:
   cm_debug: 10
   cm_services: 3
   cm_mode: 10
+```
+- the debug intervals specify state logging for the data manager and camera manager in seconds
+- data manager aprs represents packet sending in seconds
+- data manager influx stands for measurement upload to database in seconds
+- camera manager services is the rate at which service and uptime monitoring is updated in seconds
+- camera manager mode sets management schedules for offline and pop mode
+
+```
   ping_fail: 30
   cam_cycle: 120
-  live_mode_stop: 20
+  live_mode_stop: 30
 ```
-- the debug intervals 
+- how many seconds pings need to fail for switching to offline mode
+- cycle cameras in offline and pop mode every so many seconds
+- delay webcam livestream stop for an amount of seconds to give new streams some time to intialize
 
 
 ## <a name="rpi-setup" />Setup
