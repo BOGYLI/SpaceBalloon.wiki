@@ -227,7 +227,46 @@ bus:
   gps: 4
   magnet: 6
 ```
-- this value needs to be adjusted a few hours before launch
+- these are the I2C bus IDs of the sensors
+- they need to match the configuration in the `/boot/firmware/config.txt` available [here](#rpi-setup-interfaces)
+- there is usually no need to change this
+
+
+### <a name="rpi-config-i2c" />Intervals and Timeouts
+
+```
+interval:
+  adc: 1
+  climate: 1
+  co2: 1
+  magnet: 1
+  spectral: 1
+  system: 1
+```
+- readout intervals in seconds for the sensors
+
+```
+  photo_offset: 4
+  photo_delay: 20
+```
+- the photo delay specifies the webcam photo interval in seconds
+- meanwhile the offset gets multiplied by the camera ID and added to a timing alignment grid in seconds
+- example with `photo_offset: 4` and `photo_delay: 20`
+  - webcam 0: `now - (now % 20) + (0 * 4)`
+  - webcam 1: `now - (now % 20) + (1 * 4)`
+  - webcam 2: `now - (now % 20) + (2 * 4)`
+
+```
+  dm_debug: 10
+  dm_aprs: 60
+  dm_influx: 3
+  cm_debug: 10
+  cm_services: 3
+  cm_mode: 10
+  ping_fail: 30
+  cam_cycle: 120
+  live_mode_stop: 20
+```
 
 
 ## <a name="rpi-setup" />Setup
