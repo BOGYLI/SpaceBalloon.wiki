@@ -188,6 +188,18 @@ Method 2: SSH over WiFi (very slow, only use if necessary)
 - follow the instructions
 
 
+## <a name="rpi-config" />Configuration
+
+There are a few things that can be configured through the `config.yml` file.
+To edit please use
+- `sp` \
+  to make sure you are in the repository directory
+- `sudo nvim config.yml` \
+  or \
+  `sudo nano config.yml`
+  to open your preferred text editor.
+
+
 ## <a name="rpi-setup" />Setup
 
 The following steps are useful to make a full production instance of the software on board.
