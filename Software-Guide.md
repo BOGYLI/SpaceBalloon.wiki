@@ -196,8 +196,17 @@ To edit please use
   to make sure you are in the repository directory
 - `sudo nvim config.yml` \
   or \
-  `sudo nano config.yml`
+  `sudo nano config.yml` \
   to open your preferred text editor.
+
+
+### <a name="rpi-climate" />Climate
+
+`sea_level_pressure: 1013.25`
+- this value needs to be adjusted a few hours before launch
+- open this [map](https://zoom.earth/maps/pressure/#view=47.625005,9.798937,9z)
+- search for your location and read the current pressure conditions
+- set the sea level pressure in hPa (default value is `1013.25`)
 
 
 ## <a name="rpi-setup" />Setup
