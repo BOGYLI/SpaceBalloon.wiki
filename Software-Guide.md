@@ -12,8 +12,12 @@ This is a big collection of various guides for different software operations. Us
     - [Climate](#rpi-config-climate)
     - [Sensor I2C Bus](#rpi-config-i2c)
     - [Timeouts and Intervals](#rpi-config-durations)
-    - [Webcams](#rpi-config-webcams)
-    - [Sensor I2C Bus](#rpi-config-i2c)
+    - [Webcam Path ID](#rpi-config-webcam)
+    - [Offline and Pop Mode](#rpi-config-mode)
+    - [InfluxDB](#rpi-config-influx)
+    - [Stream](#rpi-config-stream)
+    - [APRS](#rpi-config-aprs)
+    - [Storage](#rpi-config-storage)
   - [Setup](#rpi-setup)
     - [Flashing](#rpi-setup-flashing)
     - [Network](#rpi-setup-network)
@@ -205,13 +209,25 @@ To edit please use
   to open your preferred text editor.
 
 
-### <a name="rpi-climate" />Climate
+### <a name="rpi-config-climate" />Climate
 
 `sea_level_pressure: 1013.25`
 - this value needs to be adjusted a few hours before launch
 - open this [map](https://zoom.earth/maps/pressure/#view=47.625005,9.798937,9z)
 - search for your location and read the current pressure conditions
 - set the sea level pressure in hPa (default value is `1013.25`)
+
+
+### <a name="rpi-config-i2c" />Sensor I2C Bus
+
+```
+bus:
+  adc: 7
+  co2: 5
+  gps: 4
+  magnet: 6
+```
+- this value needs to be adjusted a few hours before launch
 
 
 ## <a name="rpi-setup" />Setup
