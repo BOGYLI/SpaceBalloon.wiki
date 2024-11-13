@@ -295,7 +295,29 @@ webcams:
 - these values depend on your webcam USB cable management
 - list all webcams \
   `v4l2-ctl --list-devices`
-- 
+- copy the USB path IDs from the parentheses
+- assign them to the webcams (this isn't the device index, but the module index)
+- this is necessary because of regularly changing camera device indices
+
+
+### <a name="rpi-config-mode" />Offline and Pop Mode
+
+```
+mode:
+  offline_auto: true
+  offline_ping: "192.168.25.2"
+```
+- automatic switching to offline mode can be toggled on and off
+- the offline ping specifies the hostname to ping with ICMP to determine connection status
+
+```
+  pop_auto: true
+  pop_pressure: 50
+  pop_altitude: 25000
+```
+- automatic switching to pop mode can be toggled on and off
+- the maximum pressure for pop mode in hPa
+- the minimum altitude for pop mode in meters
 
 
 ## <a name="rpi-setup" />Setup
