@@ -320,6 +320,60 @@ mode:
 - the minimum altitude for pop mode in meters
 
 
+### <a name="rpi-config-influx" />InfluxDB
+
+```
+influx:
+  url: "https://influx.balloon.nikogenia.de"
+  org: "makerspace"
+  bucket: "balloon"
+  token: ""
+```
+- access information for the InfluxDB database
+
+
+### <a name="rpi-config-stream" />Stream
+
+```
+stream:
+  url: "srt://server.balloon.nikogenia.de:8890?streamid=publish:#PATH:#USERNAME:#PASSWORD&pkt_size=1316"
+  username: "maker"
+  password: ""
+```
+- stream URL for the SRT stream to the media server
+- username and password get replaced at the placeholders
+
+
+### <a name="rpi-config-aprs" />APRS
+
+```
+aprs:
+  device: "usb-Silicon_Labs_CP2102N_USB_to_UART_Bridge_Controller_02e63ec96457ed11b7bb50ca5720eef3-if00-port0"
+  src: "DN5WA-2"
+  dst: "APRS-0"
+```
+- device is used to specify the USB path ID of the PicoAPRS connected
+- use can list all device and pick the right one with \
+  `ls -l /dev/serial/by-id/`
+- src stands for the source callsign for APRS packets
+- dst stands for the destination callsign for APRS packets
+
+
+### <a name="rpi-config-storage" />Storage
+
+```
+storage:
+  sensor:
+    default:
+      path: "./data/sensor"
+  video:
+    path: "./data/video"
+    backups: []
+  remote: "hetzner:System/photo"
+```
+- access information for the InfluxDB database
+
+
 ## <a name="rpi-setup" />Setup
 
 The following steps are useful to make a full production instance of the software on board.
