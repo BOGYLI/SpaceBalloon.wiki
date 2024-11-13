@@ -282,6 +282,22 @@ interval:
 - delay webcam livestream stop for an amount of seconds to give new streams some time to intialize
 
 
+### <a name="rpi-config-webcam" />Webcam Path ID
+
+```
+webcams:
+  0: "usb-xhci-hcd.1-2"
+  1: "usb-xhci-hcd.0-1.2"
+  2: "usb-xhci-hcd.0-1.3"
+  3: "usb-xhci-hcd.1-1.4"
+  4: "usb-xhci-hcd.1-1.3"
+```
+- these values depend on your webcam USB cable management
+- list all webcams \
+  `v4l2-ctl --list-devices`
+- 
+
+
 ## <a name="rpi-setup" />Setup
 
 The following steps are useful to make a full production instance of the software on board.
