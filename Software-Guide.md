@@ -17,7 +17,7 @@ This is a big collection of various guides for different software operations. Us
     - [InfluxDB](#rpi-config-influx)
     - [Stream](#rpi-config-stream)
     - [APRS](#rpi-config-aprs)
-    - [Storage](#rpi-config-storage)
+    - [Storage Box](#rpi-config-storage)
   - [Setup](#rpi-setup)
     - [Flashing](#rpi-setup-flashing)
     - [Network](#rpi-setup-network)
@@ -359,7 +359,7 @@ aprs:
 - dst stands for the destination callsign for APRS packets
 
 
-### <a name="rpi-config-storage" />Storage
+### <a name="rpi-config-storage" />Storage Box
 
 ```
 storage:
@@ -369,9 +369,14 @@ storage:
   video:
     path: "./data/video"
     backups: []
+```
+- these options are legacy and shouldn't be changed due to unfinished implementation
+
+```
   remote: "hetzner:System/photo"
 ```
-- access information for the InfluxDB database
+- remote path with rclone remote prefix for storage box upload location
+- do not use a `/` at the root position
 
 
 ## <a name="rpi-setup" />Setup
