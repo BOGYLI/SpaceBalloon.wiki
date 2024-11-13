@@ -1,5 +1,6 @@
 This is a big collection of various guides for different software operations. Use the links below to navigate!
 
+- [Audio Setup](#audio)
 - [Raspberry Pi](#rpi)
   - [Usage](#rpi-usage)
     - [Service Execution](#rpi-usage-exe)
@@ -26,27 +27,7 @@ This is a big collection of various guides for different software operations. Us
     - [Space Balloon Software](#rpi-setup-balloon)
 
 
-# Webcam Logic
-l: off \
-v0: off \
-v1: off \
-v2: off \
-
-if offline (Ping an 192.168.25.2 / 10s - Fail nach 3x): \
-   l: off \
-   v0: cycle [1, 2] \
-   v1: cycle [0, 3, 4] \
-   v2: off \
-   
-
-if pop (50HPa or 25000m filter invalid data): \
-   v0: cycle [0, 1, 2, 3] \
-   v1: 4 \
-   v2: off \
-
-command recv -> online
-
-# Audio Setup
+# <a name="audio" />Audio Setup
 
 ## Publisher
 
