@@ -158,6 +158,17 @@ _WARNING: BE AWARE OF WHAT YOU ARE DOING AND READ EVERYTHING CAREFULLY BEFORE CO
   `splogf #SERVICE`
 - go through the logs of all services one by one
   `sp logall`
+- to debug power delivery check all power rails of the Raspberry Pi using \
+  `vcgencmd pmic_read_adc`
+- I/O related system logs can be viewed with \
+  `dmesg`
+- if you have to check global logs of the whole system use \
+  - `sudo journalctl -b 0`
+    for everything since this boot
+  - `sudo journalctl -e -b -1`
+    for everything until last shutdown
+  - add `| grep #KEYWORD` to filter for specific keywords
+  - the option `-k` filters for kernel logs only
 
 _Note that the prefix `balloon-` and suffix `.service` are added automatically!_
 
