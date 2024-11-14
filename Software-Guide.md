@@ -42,14 +42,12 @@ This is a big collection of various guides for different software operations. Us
 - import these via the options in the menu bar
 - open settings
   - go to the `Stream` tab
-  - 
-    - streamid (replace #PASSWORD respectively) \
-      `publish:audiomc:maker:#PASSWORD`
+  - replace the second slot in the streamid with the desired stream path
+    - mission control `publish:audiomc:maker:#PASSWORD`
+    - launch field `publish:audiosp:maker:#PASSWORD`
+    - radio `publish:audioradio:maker:#PASSWORD`
   - visit the `Audio` tab
-    - make sure the right microphone is configured as an input
-    - scroll down to the `Hotkeys` section and enable `Push-To-Talk` for the correct audio device
-  - take a look at the `Hotkeys` tab
-    - scroll down to your audio device and input a key for `Push-To-Talk`
+    - make sure no inputs are configured as defaults
   - click `Okay` to exit the settings
 
 ## FFmpeg (OLD)
