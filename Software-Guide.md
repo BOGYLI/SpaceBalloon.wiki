@@ -1,6 +1,10 @@
 This is a big collection of various guides for different software operations. Use the links below to navigate!
 
-- [Audio Setup](#audio)
+- [Audio](#audio)
+  - [Usage](#audio-usage)
+  - [Setup](#audio-setup)
+- [APRS Receiver](#aprs)
+- [Mission Control Console](#console)
 - [Raspberry Pi](#rpi)
   - [Usage](#rpi-usage)
     - [Service Execution](#rpi-usage-exe)
@@ -27,20 +31,18 @@ This is a big collection of various guides for different software operations. Us
     - [Space Balloon Software](#rpi-setup-balloon)
 
 
-# <a name="audio" />Audio Setup
+# <a name="audio" />Audio
 
-## Publisher
+## <a name="audio-usage" />Usage
 
-### Setup
+## <a name="audio-setup" />Setup
 
 - install the latest version of OBS Studio on the Windows 11 machine
-- create a new profile and scene collection
+- download the OBS profile and scene collection `Space_Balloon_Audio`
+- import these via the options in the menu bar
 - open settings
   - go to the `Stream` tab
-    - platform \
-      `Custom`
-    - server \
-      `srt://server.balloon.nikogenia.de:8890`
+  - 
     - streamid (replace #PASSWORD respectively) \
       `publish:audiomc:maker:#PASSWORD`
   - visit the `Audio` tab
@@ -49,9 +51,6 @@ This is a big collection of various guides for different software operations. Us
   - take a look at the `Hotkeys` tab
     - scroll down to your audio device and input a key for `Push-To-Talk`
   - click `Okay` to exit the settings
-
-### Usage
-
 
 ## FFmpeg (OLD)
 
@@ -65,6 +64,9 @@ This is a big collection of various guides for different software operations. Us
 
 
 # <a name="rpi" />Raspberry Pi
+
+Usage guides are coming first for ease of discovery, the [setup guide](#rpi-setup) is following after.
+
 
 ## <a name="rpi-usage" />Usage
 
