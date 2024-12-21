@@ -9,7 +9,7 @@ gpio pins sda=2 scl=3
 - multiplexer (grey=sda, purple=scl, blue=ground, white=3.3V, yellow=3.3V, green=ground)
 - climate (yellow=sda, green=scl, blue=ground, purple=3.3V)
 - spectral (brown=sda, black=scl, orange=ground, red=3.3V)
-- thermal (purpel=sda, green=scl, blue=ground, yellow=3.3V)
+- thermal (purple/white=sda, green/black=scl, blue/grey=ground, yellow/purple=3.3V)
 
 ### bus 4
 gpio pins sda=5 scl=6
