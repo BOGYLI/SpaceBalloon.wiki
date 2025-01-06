@@ -25,7 +25,7 @@
 | `q`                                        | Quit                                                    |
 | `l[x]`                                     | Livestream camera `x`                                   |
 | `l`                                        | Stop camera livestream                                  |
-| `v[xyz]`                                   | Save video file for camera `x, y, z`                    |
+| `v[xy]`                                    | Save video file for camera `x, y`                       |
 | `v`                                        | Stop saving video file                                  |
 | `pb`                                       | Go back a phase                                         |
 | `pn`                                       | Go to next phase                                        |
