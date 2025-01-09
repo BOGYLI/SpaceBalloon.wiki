@@ -29,6 +29,11 @@ This is a big collection of various guides for different software operations. Us
     - [Code and Dependencies](#rpi-setup-dependencies)
     - [Interfaces](#rpi-setup-interfaces)
     - [Space Balloon Software](#rpi-setup-balloon)
+- [Server](#server)
+  - [Main Server](#server-main)
+    - [Setup](#server-main-setup)
+      - [Crontab](#server-main-setup-crontab)
+  - [OBS Server](#server-obs)
 
 
 # <a name="audio" />Audio
@@ -511,3 +516,17 @@ sudo systemctl status wg-quick@wg0
 - start all services \
   `sp startall`
 - everything should be running now
+
+
+# <a name="server" />Server
+
+Both the main and OBS server are located at the Hetzner datacenter in Nürnberg.
+
+
+## <a name="server-main" />Main Server
+
+### <a name="server-main-setup" />Setup
+
+#### <a name="server-main-setup-crontab" />Crontab
+
+## <a name="server-obs" />OBS Server
