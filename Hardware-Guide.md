@@ -2,6 +2,7 @@ This is a big collection of various guides for different hardware operations. Us
 
 - [Runcam](#runcam)
 - [SPOT Trace](#spot)
+  - [Controls](#spot-controls)
 - [Power Delivery](#power)
   - [Raspberry Pi](#power-raspi)
 
@@ -14,6 +15,7 @@ This is a big collection of various guides for different hardware operations. Us
 The official user manual can be found here: \
 https://www.globalstar.com/getmedia/0438445f-761b-4c4c-a18f-35895cb0cc0b/spot-trace-user-guide.pdf
 
+## <a name="spot-controls" />Controls
 ![Spot Controls](https://github.com/BOGYLI/SpaceBalloon/blob/main/resources/images/spot-controls.jpg)
 
 
