@@ -31,8 +31,9 @@ This is a big collection of various guides for different software operations. Us
     - [Space Balloon Software](#rpi-setup-balloon)
 - [Server](#server)
   - [Main Server](#server-main)
-    - [Setup](#server-main-setup)
-      - [Crontab](#server-main-setup-crontab)
+    - [Usage](#server-main-usage)
+    - [System Setup](#server-main-setup-system)
+    - [Docker Setup](#server-main-setup-docker)
   - [OBS Server](#server-obs)
 
 
@@ -525,6 +526,10 @@ Both the main and OBS server are located at the Hetzner datacenter in Nürnberg.
 
 ## <a name="server-main" />Main Server
 
+
+### <a name="server-main-usage" />Usage
+
+
 ### <a name="server-main-setup-system" />System Setup
 
 #### First Steps
@@ -560,6 +565,8 @@ apt install wireguard rclone
 ```
 
 #### Node Exporter
+
+#### Rclone
 
 ### <a name="server-main-setup-docker" />Docker Setup
 
