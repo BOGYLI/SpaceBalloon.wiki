@@ -612,7 +612,8 @@ Both the main and OBS server are located at the Hetzner datacenter in Nürnberg.
   - German
   - Right Alt (AltGr)
   - Right Alt (AltGr)
-- update configuration with `setupcon`
+- update configuration with \
+  `setupcon`
 - set timezone by executing \
   `timedatectl set-timezone Europe/Berlin`
 - update and install packages
