@@ -647,6 +647,40 @@ apt install wireguard rclone
 
 #### Node Exporter
 
+- create and switch to directory \
+  `mkdir node-exporter && cd ./node-exporter`
+- search for the latest release on https://github.com/prometheus/node_exporter/releases
+- insert version, OS and architecture into command and execute it \
+  `wget https://github.com/prometheus/node_exporter/releases/download/v<VERSION>/node_exporter-<VERSION>.<OS>-<ARCH>.tar.gz`
+- extract and test (Ctrl-C to exit)
+```
+tar xvfz node_exporter-*.*-*.tar.gz
+rm node_exporter-*.*-*.tar.gz
+cd node_exporter-*.*-*
+./node_exporter
+```
+- insert path, version, OS, architecture and save the service configuration to `/etc/systemd/system/node-exporter.service`
+```
+[Unit]
+Description=Node Exporter
+
+[Service]
+User=root
+Group=root
+ExecStart=/<PATH>/node-exporter/node_exporter-<VERSION>.<OS>-<ARCH>/node_exporter
+
+[Install]
+WantedBy=multi-user.target
+```
+- enable, start and check the service
+```
+systemctl enable node-exporter
+systemctl daemon-reload
+systemctl start node-exporter
+systemctl status node-exporter
+```
+
+
 #### Rclone
 
 - enter configuration menu \
@@ -657,7 +691,7 @@ apt install wireguard rclone
       `hetzner`
     - type: \
       `sftp`
-    - host (in our case the following, use your own if reproducing): \ 
+    - host (in our case the following, use your own if reproducing): \
       `u421785.your-storagebox.de`
     - user (in our case the following, use your own if reproducing): \
       `u421785`
