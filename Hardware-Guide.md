@@ -14,7 +14,7 @@ This is a big collection of various guides for different hardware operations. Us
 
 # <a name="sensor" />Sensor Wiring
 
-The wiring of all sensors and their pin layout are specified in the following chapter.
+The wiring of all sensors and their pin layout is specified in the following chapter.
 
 - check the Raspberry Pi pinout with \
   `pinout` \
