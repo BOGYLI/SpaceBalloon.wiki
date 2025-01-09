@@ -4,7 +4,7 @@ This is a big collection of various guides for different software operations. Us
 - [Audio](#audio)
   - [Usage](#audio-usage)
   - [Setup](#audio-setup)
-- [APRS Receiver](#aprs)
+- [APRS Receiver](#aprsrecv)
 - [Raspberry Pi](#rpi)
   - [Usage](#rpi-usage)
     - [Service Execution](#rpi-usage-exe)
@@ -40,6 +40,56 @@ This is a big collection of various guides for different software operations. Us
 # <a name="console" />Mission Control Console
 
 
+## <a name="console-setup" />Setup
+
+## <a name="console-open" />Open
+
+- change your working directory to the console \
+  `cd console`
+- install requests package \
+  `pip install requests`
+
+- startup main script \
+  `python main.py`
+
+- enter the password
+
+### Custom Mode
+
+- use the command line flag `-c` or `--custom`
+
+- follow the login options
+
+## Commands
+
+| Command                                    | Description                                             |
+|--------------------------------------------|---------------------------------------------------------|
+| `h`                                        | Show help                                               |
+| `q`                                        | Quit                                                    |
+| `l[x]`                                     | Livestream camera `x`                                   |
+| `l`                                        | Stop camera livestream                                  |
+| `v[xy]`                                    | Save video file for camera `x, y`                       |
+| `v`                                        | Stop saving video file                                  |
+| `pb`                                       | Go back a phase                                         |
+| `pn`                                       | Go to next phase                                        |
+| `s`                                        | Toggle sensor data display                              |
+| `sc aprs`                                  | Change connection source to APRS                        |
+| `sc wifi`                                  | Change connection source to WiFi                        |
+| `sh gps`                                   | Change height source to GPS altitude                    |
+| `sh climate`                               | Change height source to climate pressure                |
+| `ts`                                       | Select title and subtitle popup from configuration list |
+| `tc [title];[subtitle]`                    | Set title and subtitle popup to custom text             |
+| `th`                                       | Hide title and subtitle popup                           |
+| `r reboot system`                          | Reboot full Raspberry Pi system                         |
+| `r restart [service]`                      | Restart a systemd service                               |
+| `r start [service]`                        | Start a systemd service                                 |
+| `r stop [service]`                         | Stop a systemd service                                  |
+| `c[seconds]`                               | Set countdown to `seconds`                              |
+| `c [month];[day];[hour];[minute];[second]` | Set countdown to date and time                          |
+| `cs[seconds]`                              | Set stream countdown to `seconds`                       |
+| `cs [month];[day];[hour];[minute];[second]`| Set stream countdown to date and time                   |
+
+
 # <a name="audio" />Audio
 
 ## <a name="audio-usage" />Usage
@@ -60,7 +110,7 @@ This is a big collection of various guides for different software operations. Us
   - click `Okay` to exit the settings
 
 
-# <a name="aprs" />APRS Receiver
+# <a name="aprsrecv" />APRS Receiver
 
 
 # <a name="rpi" />Raspberry Pi
@@ -497,7 +547,7 @@ sudo systemctl daemon-reload
 sudo systemctl start wg-quick@wg0
 sudo systemctl status wg-quick@wg0
 ```
-- restart the system
+- restart the system \
   `sudo reboot`
 
 
@@ -530,22 +580,26 @@ Both the main and OBS server are located at the Hetzner datacenter in Nürnberg.
 
 #### First Steps
 
-- change the root password `passwd`
-- configure the keyboard layout `dpkg-reconfigure keyboard-configuration`
+- change the root password with \
+  `passwd`
+- configure the keyboard layout \
+  `dpkg-reconfigure keyboard-configuration`
   - Generic 105-key PC
   - Other _(Only, if German isn't shown)_
   - German
   - Right Alt (AltGr)
   - Right Alt (AltGr)
 - update configuration with `setupcon`
-- set timezone `timedatectl set-timezone Europe/Berlin`
+- set timezone by executing \
+  `timedatectl set-timezone Europe/Berlin`
 - update and install packages
 ```
 apt update
 apt upgrade
 apt install wireguard rclone
 ```
-- reboot system with `reboot`
+- reboot system with \
+  `reboot`
 - verify login via Hetzner console is working
 
 #### Wireguard
