@@ -525,8 +525,56 @@ Both the main and OBS server are located at the Hetzner datacenter in Nürnberg.
 
 ## <a name="server-main" />Main Server
 
-### <a name="server-main-setup" />Setup
+### <a name="server-main-setup-system" />System Setup
 
-#### <a name="server-main-setup-crontab" />Crontab
+#### First Steps
+
+- change the root password `passwd`
+- configure the keyboard layout `dpkg-reconfigure keyboard-configuration`
+  - Generic 105-key PC
+  - Other _(Only, if German isn't shown)_
+  - German
+  - Right Alt (AltGr)
+  - Right Alt (AltGr)
+- update configuration with `setupcon`
+- set timezone `timedatectl set-timezone Europe/Berlin`
+- update and install packages
+```
+apt update
+apt upgrade
+apt install wireguard rclone
+```
+- reboot system with `reboot`
+- verify login via Hetzner console is working
+
+#### Wireguard
+
+#### Docker
+
+#### Crontab
+
+- execute `crontab -e` to open the editor and append the following tasks
+```
+0 0 * * * /root/influx/backup.sh
+0 1 * * * /root/prometheus/backup.sh
+```
+
+#### Node Exporter
+
+### <a name="server-main-setup-docker" />Docker Setup
+
+#### Dockge
+
+#### Traefik
+
+#### Prometheus
+
+#### Influx
+
+#### Grafana
+
+#### MediaMTX
+
+
 
 ## <a name="server-obs" />OBS Server
