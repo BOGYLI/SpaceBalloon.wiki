@@ -1,10 +1,10 @@
 This is a big collection of various guides for different software operations. Use the links below to navigate!
 
+- [Mission Control Console](#console)
 - [Audio](#audio)
   - [Usage](#audio-usage)
   - [Setup](#audio-setup)
 - [APRS Receiver](#aprs)
-- [Mission Control Console](#console)
 - [Raspberry Pi](#rpi)
   - [Usage](#rpi-usage)
     - [Service Execution](#rpi-usage-exe)
@@ -37,6 +37,9 @@ This is a big collection of various guides for different software operations. Us
   - [OBS Server](#server-obs)
 
 
+# <a name="console" />Mission Control Console
+
+
 # <a name="audio" />Audio
 
 ## <a name="audio-usage" />Usage
@@ -56,15 +59,8 @@ This is a big collection of various guides for different software operations. Us
     - make sure no inputs are configured as defaults
   - click `Okay` to exit the settings
 
-## FFmpeg (OLD)
 
-- open a terminal on the Windows machine
-- install ffmpeg with winget \
-  `winget install Gyan.FFmpeg`
-- find the name of the audio device input \
-  `ffmpeg -list_devices true -f dshow -i dummy`
-- start the stream (replace #DEVICE and #PASSWORD respectively) \
-  `ffmpeg -f dshow -i audio="#DEVICE" -acodec libopus -ab 64k -f mpegts "srt://server.balloon.nikogenia.de:8890?streamid=publish:audiomc:maker:#PASSWORD&latency=20"`
+# <a name="aprs" />APRS Receiver
 
 
 # <a name="rpi" />Raspberry Pi
