@@ -1,6 +1,10 @@
 This is a big collection of various guides for different software operations. Use the links below to navigate!
 
 - [Mission Control Console](#console)
+  - [Setup](#console-setup)
+  - [Open](#console-open)
+  - [Upload](#console-upload)
+  - [Commands](#console-commands)
 - [Audio](#audio)
   - [Usage](#audio-usage)
   - [Setup](#audio-setup)
@@ -39,28 +43,47 @@ This is a big collection of various guides for different software operations. Us
 
 # <a name="console" />Mission Control Console
 
+This is a custom CLI tool specialized to monitor and control various aspects of the mission.
+These include live and video webcam configuration, stream overlay settings, countdown management and system execution state ...
+
 
 ## <a name="console-setup" />Setup
 
+- make sure Python and Git are installed on your system
+- if no repository instance is available, clone from GitHub \
+  `git clone https://github.com/BOGYLI/SpaceBalloon.git`
+- change your working directory to the console folder of the repository \
+  `cd SpaceBalloon/console`
+- install the required packages \
+  `pip install -r requirements.txt`
+
+
 ## <a name="console-open" />Open
 
-- change your working directory to the console \
-  `cd console`
-- install requests package \
-  `pip install requests`
-
-- startup main script \
+- change your working directory to the console folder of the repository \
+  `cd SpaceBalloon/console`
+- open the console with (optional flags below) \
   `python main.py`
-
 - enter the password
 
-### Custom Mode
+### Offline Mode (Optional)
 
-- use the command line flag `-c` or `--custom`
+Can be used in the Space Balloon WiFi network to connect directly to the Raspberry Pi and APRS receiver.
 
+- use the command line flag `-o` or `--offline` for the python command
+- enter the password
+
+### Custom Mode (Optional)
+
+Asks for every configurable option.
+
+- use the command line flag `-c` or `--custom` for the python command
 - follow the login options
 
-## Commands
+
+## <a name="console-upload" />Upload
+
+## <a name="console-commands" />Commands
 
 | Command                                    | Description                                             |
 |--------------------------------------------|---------------------------------------------------------|
