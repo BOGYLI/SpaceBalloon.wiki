@@ -11,6 +11,11 @@ This is a big collection of various guides for different hardware operations. Us
 
 # <a name="spot" />SPOT Trace
 
+The official user manual can be found here:
+https://www.globalstar.com/getmedia/0438445f-761b-4c4c-a18f-35895cb0cc0b/spot-trace-user-guide.pdf
+
+![Spot Controls](https://github.com/BOGYLI/SpaceBalloon/blob/main/resources/images/spot-controls.jpg)
+
 
 # <a name="power" />Power Delivery
 
