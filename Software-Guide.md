@@ -34,6 +34,7 @@ This is a big collection of various guides for different software operations. Us
     - [Interfaces](#rpi-setup-interfaces)
     - [Space Balloon Software](#rpi-setup-balloon)
 - [Server](#server)
+  - [Storage Box](#server-storage)
   - [Main Server](#server-main)
     - [Usage](#server-main-usage)
     - [System Setup](#server-main-setup-system)
@@ -590,7 +591,11 @@ sudo systemctl status wg-quick@wg0
 
 # <a name="server" />Server
 
-Both the main and OBS server are located at the Hetzner datacenter in Nürnberg.
+Both the main and OBS server are rent in the Hetzner Cloud at the Hetzner datacenter in Nürnberg.
+The storage box with 1 TB capacity is hosted by Hetzner too.
+
+
+## <a name="server-storage" />Storage Box
 
 
 ## <a name="server-main" />Main Server
@@ -637,10 +642,36 @@ apt install wireguard rclone
 0 0 * * * /root/influx/backup.sh
 0 1 * * * /root/prometheus/backup.sh
 ```
+- check success by inspecting the result of \
+  `crontab -l`
 
 #### Node Exporter
 
 #### Rclone
+
+- enter configuration menu \
+  `rclone config`
+  - create new remote \
+    `n`
+    - name: \
+      `hetzner`
+    - type: \
+      `sftp`
+    - host (in our case the following, use your own if reproducing): \ 
+      `u421785.your-storagebox.de`
+    - user (in our case the following, use your own if reproducing): \
+      `u421785`
+    - port: \
+      `23`
+    - select yes for own password: \
+      `y`
+    - enter your password and repeat
+    - repeat enter key until you are back to the main menu
+  - quit the configuration \
+    `q`
+- test the connection by asking for storage status
+  `rclone about herzner:`
+
 
 ### <a name="server-main-setup-docker" />Docker Setup
 
