@@ -10,8 +10,8 @@ v2: off \
 
 if offline (Ping an 192.168.25.2 / 10s - Fail nach 3x): \
    l: off \
-   v0: cycle [1, 2] \
-   v1: cycle [0, 3, 4] \
+   v0: cycle [2, 3] \
+   v1: cycle [0, 1, 4] \
    v2: off \
    
 
