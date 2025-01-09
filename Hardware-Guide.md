@@ -1,8 +1,8 @@
 This is a big collection of various guides for different hardware operations. Use the links below to navigate!
 
 - [Sensor Wiring](#sensor)
-  - [I2C](#runcam-i2c)
-  - [ADC](#runcam-adc)
+  - [I2C](#sensor-i2c)
+  - [ADC](#sensor-adc)
 - [Runcam](#runcam)
   - [MicroSD](#runcam-microsd)
   - [Controls](#runcam-controls)
