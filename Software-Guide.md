@@ -648,9 +648,9 @@ PublicKey = #
 AllowedIPs = 10.25.1.2/32
 PersistentKeepalive = 25
 ```
-- run wireguard manually to test whether everything is running
+- run wireguard manually to test whether everything is running \
   `wg-quick up /etc/wireguard/wg0.conf`
-- stop test execution
+- stop test execution \
   `wg-quick down /etc/wireguard/wg0.conf`
 - enable wireguard service
 ```
@@ -661,6 +661,28 @@ systemctl status wg-quick@wg0
 ```
 
 #### Docker
+
+- delete old packages
+  `for pkg in docker.io docker-doc docker-compose podman-docker containerd runc; do sudo apt-get remove $pkg; done`
+- add GPG key and repository
+```
+apt update
+apt install ca-certificates curl
+install -m 0755 -d /etc/apt/keyrings
+curl -fsSL https://download.docker.com/linux/debian/gpg -o /etc/apt/keyrings/docker.asc
+chmod a+r /etc/apt/keyrings/docker.asc
+echo \
+  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/debian \
+  $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \
+  sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+sudo apt update
+```
+- install docker packages
+  `apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
+- test docker installation with hello world image
+  `docker run hello-world`
+- create virtual docker network for more flexibility \
+  `docker network create --subnet 172.18.0.0/16 --gateway 172.18.0.1 -o "com.docker.network.bridge.name"="server" server`
 
 #### Crontab
 
