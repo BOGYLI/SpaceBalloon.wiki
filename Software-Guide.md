@@ -662,7 +662,7 @@ systemctl status wg-quick@wg0
 
 #### Docker
 
-- delete old packages
+- delete old packages \
   `for pkg in docker.io docker-doc docker-compose podman-docker containerd runc; do sudo apt-get remove $pkg; done`
 - add GPG key and repository
 ```
@@ -677,9 +677,9 @@ echo \
   sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
 sudo apt update
 ```
-- install docker packages
+- install docker packages \
   `apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
-- test docker installation with hello world image
+- test docker installation with hello world image \
   `docker run hello-world`
 - create virtual docker network for more flexibility \
   `docker network create --subnet 172.18.0.0/16 --gateway 172.18.0.1 -o "com.docker.network.bridge.name"="server" server`
