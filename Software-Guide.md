@@ -625,13 +625,40 @@ The storage box with 1 TB capacity is hosted by Hetzner too.
 ```
 apt update
 apt upgrade
-apt install wireguard rclone
+apt install wireguard rclone neovim
 ```
 - reboot system with \
   `reboot`
 - verify login via Hetzner console is working
 
 #### Wireguard
+
+- generate your wireguard key pairs at https://www.wireguardconfig.com/
+- insert them into the configuration and save it to `/etc/wireguard/wg0.conf`
+```
+[Interface]
+PrivateKey = #
+Address = 10.25.1.1/24
+ListenPort = 51820
+PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
+PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -t nat -D POSTROUTING -o eth0 -j MASQUERADE
+
+[Peer]  
+PublicKey = #
+AllowedIPs = 10.25.1.2/32
+PersistentKeepalive = 25
+```
+- run wireguard manually to test whether everything is running
+  `wg-quick up /etc/wireguard/wg0.conf`
+- stop test execution
+  `wg-quick down /etc/wireguard/wg0.conf`
+- enable wireguard service
+```
+systemctl enable wg-quick@wg0.service
+systemctl daemon-reload
+systemctl start wg-quick@wg0
+systemctl status wg-quick@wg0
+```
 
 #### Docker
 
@@ -680,7 +707,6 @@ systemctl start node-exporter
 systemctl status node-exporter
 ```
 
-
 #### Rclone
 
 - enter configuration menu \
@@ -704,7 +730,7 @@ systemctl status node-exporter
   - quit the configuration \
     `q`
 - test the connection by asking for storage status
-  `rclone about herzner:`
+  `rclone about hetzner:`
 
 
 ### <a name="server-main-setup-docker" />Docker Setup
